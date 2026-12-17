@@ -1,0 +1,533 @@
+{
+ "formato": 1,
+ "patch": "16.23",
+ "anterior": "16.22",
+ "desde": "2026-12-01",
+ "origem": {
+  "jogo": "16.23.8418428+branch.releases-16-23.content.release",
+  "anterior": "16.22.8348910+branch.releases-16-22.content.release",
+  "receita": "b57232e6e5aa895c"
+ },
+ "regras": {
+  "curam_muito": [
+   2,
+   8,
+   9,
+   16,
+   19,
+   36,
+   37,
+   48,
+   50,
+   106,
+   122,
+   147,
+   154,
+   233,
+   234,
+   235,
+   266,
+   267,
+   350,
+   420,
+   517,
+   902
+  ],
+  "grupos": {
+   "Items/ItemGroups/MythicItems": [
+    3802,
+    4635,
+    4636
+   ],
+   "Items/ItemGroups/StopwatchGroup": [
+    2420,
+    2421
+   ],
+   "anular": [
+    3102,
+    3814,
+    4632
+   ],
+   "botas": [
+    1001,
+    2422,
+    3006,
+    3008,
+    3009,
+    3010,
+    3013,
+    3020,
+    3047,
+    3111,
+    3117,
+    3158,
+    3168,
+    3170,
+    3171,
+    3172,
+    3173,
+    3174,
+    3175,
+    3176
+   ],
+   "botas sem efeito ativo": [
+    1001,
+    2422,
+    3006,
+    3008,
+    3009,
+    3010,
+    3013,
+    3020,
+    3047,
+    3111,
+    3117,
+    3158,
+    3168,
+    3176
+   ],
+   "doran": [
+    1054,
+    1055,
+    1056,
+    1086,
+    1101,
+    1102,
+    1103,
+    1105,
+    1106,
+    1107,
+    1120,
+    3865,
+    3866,
+    3867,
+    3869,
+    3870,
+    3871,
+    3876,
+    3877
+   ],
+   "espinhos": [
+    3075,
+    3076
+   ],
+   "eternidade": [
+    3803,
+    6657
+   ],
+   "glória": [
+    1082,
+    3041
+   ],
+   "guardião": [
+    2051,
+    3112,
+    3177,
+    3184
+   ],
+   "hidras": [
+    3074,
+    3077,
+    3748,
+    6631,
+    6698
+   ],
+   "imolação": [
+    3068,
+    6660,
+    6664
+   ],
+   "impulso": [
+    3002,
+    3742
+   ],
+   "itens de ouro": [
+    1101,
+    1102,
+    1103,
+    1105,
+    1106,
+    1107,
+    3865,
+    3866,
+    3867,
+    3869,
+    3870,
+    3871,
+    3876,
+    3877
+   ],
+   "lágrima": [
+    2526,
+    3003,
+    3004,
+    3070,
+    3119
+   ],
+   "lâmina arcana": [
+    2510,
+    3057,
+    3078,
+    3100,
+    3508,
+    3877,
+    6662
+   ],
+   "mercúrio": [
+    3139,
+    3140
+   ],
+   "penetração de armadura": [
+    3033,
+    3035,
+    3036,
+    3071,
+    3302,
+    6694
+   ],
+   "penetração mágica": [
+    3135,
+    3137,
+    3302,
+    4630,
+    8010
+   ],
+   "poções": [
+    2003,
+    2031,
+    2033
+   ],
+   "salva-vidas": [
+    2525,
+    3003,
+    3040,
+    3053,
+    3155,
+    3156,
+    6673
+   ],
+   "{29affd88}": [
+    3004,
+    3042
+   ],
+   "{2bb000ae}": [
+    3003,
+    3040
+   ],
+   "{3aa8b165}": [
+    1101,
+    1102,
+    1103,
+    1105,
+    1106,
+    1107
+   ],
+   "{9d42d534}": [
+    3119,
+    3121
+   ],
+   "{f842a497}": [
+    2526,
+    2530
+   ]
+  },
+  "dao_escudo": [
+   2504,
+   3040,
+   3053,
+   3072,
+   3121,
+   3156,
+   3190,
+   6673,
+   6692
+  ],
+  "efeitos": {
+   "critico": {
+    "3143": "Reduz o dano dos acertos críticos"
+   },
+   "ataques": {
+    "3110": "Diminui a velocidade de ataque de quem está perto"
+   },
+   "escudo": {
+    "6695": "Enfraquece os escudos de quem você acerta"
+   },
+   "vida": {
+    "3036": "Causa mais dano em quem tem muita vida",
+    "3153": "Cada ataque tira uma parte da vida do alvo",
+    "6653": "Queima uma parte da vida máxima do alvo"
+   },
+   "cura": {
+    "3033": "Corta a cura de quem você acerta",
+    "3075": "Corta a cura de quem ataca você",
+    "3165": "Corta a cura de quem você acerta",
+    "6609": "Corta a cura de quem você acerta"
+   },
+   "magico": {
+    "2504": "Dá um escudo contra magia que se refaz fora da luta",
+    "3102": "Bloqueia uma habilidade",
+    "3156": "Dá um escudo contra magia quando a sua vida fica baixa",
+    "3814": "Bloqueia uma habilidade",
+    "4401": "Deixa você mais resistente enquanto sofre magia"
+   },
+   "fisico": {
+    "3026": "Faz você voltar depois de morrer",
+    "3143": "Dá armadura e reduz o dano dos acertos críticos",
+    "3157": "Deixa você intocável por um instante",
+    "6333": "Espalha o dano sofrido por alguns segundos"
+   },
+   "controle": {
+    "3139": "Tira você do controle de grupo",
+    "3222": "Tira um aliado do controle de grupo"
+   },
+   "armadura deles": {
+    "3071": "Reduz a armadura deles para o time todo"
+   },
+   "resistencia deles": {
+    "8010": "Reduz a resistência mágica deles para o time todo",
+    "8020": "Faz quem está perto de você sofrer mais dano mágico"
+   },
+   "proteger": {
+    "3109": "Você divide o dano que essa pessoa sofre",
+    "3222": "Tira essa pessoa do controle de grupo",
+    "3504": "Acelera os ataques de quem você cura ou protege",
+    "6616": "Fortalece as habilidades de quem você cura ou protege"
+   }
+  },
+  "runas": {
+   "resistentes": [
+    8017
+   ],
+   "assassinos": [
+    8473
+   ],
+   "prendem": [
+    5013,
+    8242
+   ]
+  },
+  "apelidos": {
+   "nunuwillump": "nunu"
+  },
+  "monstros": {
+   "DRAGON": "dragao",
+   "BARON_NASHOR": "barao",
+   "RIFTHERALD": "arauto",
+   "HORDE": "larvas"
+  }
+ },
+ "mudancas": {
+  "campeoes": {
+   "1": {
+    "nome": "Annie",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano da aura do R: 8/12/16 para 10/15/20",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Vida do R: de 1150 a 3500 para 1275 a 4000 (do nível 1 ao 18)",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Vida do R: agora soma 150% da sua Vida adicional",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano de Ataque do R: 30/45/60 para 30/50/70",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "3": {
+    "nome": "Galio",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Escudo do W: 7,5/9/10,5/12/13,5% para 8/11/14/17/20% da sua Vida máxima",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "7": {
+    "nome": "LeBlanc",
+    "sentido": "enfraquecido",
+    "fatos": [
+     {
+      "texto": "Dano do Sigilo do Q: 40% para 35% do Poder de Habilidade",
+      "sentido": "enfraquecido"
+     }
+    ]
+   },
+   "11": {
+    "nome": "Master Yi",
+    "sentido": "enfraquecido",
+    "fatos": [
+     {
+      "texto": "Dano do Q: 70% para 60% do Dano de Ataque",
+      "sentido": "enfraquecido"
+     }
+    ]
+   },
+   "81": {
+    "nome": "Ezreal",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano do W: 100% para 115% do Dano de Ataque adicional",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do W: 90% para 100% do Poder de Habilidade",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do R: 350/550/750 para 350/600/850",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do R: 100% para 110% do Dano de Ataque adicional",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do R: 110% para 120% do Poder de Habilidade",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "134": {
+    "nome": "Syndra",
+    "sentido": "enfraquecido",
+    "fatos": [
+     {
+      "texto": "Recarga do E: 15 s para 17/16,5/16/15,5/15 s",
+      "sentido": "enfraquecido"
+     },
+     {
+      "texto": "Custo do E: 50 para 60",
+      "sentido": "enfraquecido"
+     }
+    ]
+   },
+   "150": {
+    "nome": "Gnar",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano do bumerangue do Q: 125% para 135% do Dano de Ataque",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do pedregulho do Q: 140% para 150% do Dano de Ataque",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "161": {
+    "nome": "Vel'Koz",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano total do R: 450/700/925 para 450/700/950",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "254": {
+    "nome": "Vi",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano do E: 10/30/50/70/90 para 10/35/60/85/110",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "268": {
+    "nome": "Azir",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Alcance do ataque: 525 para 550",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do W: 50% para 67%",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "432": {
+    "nome": "Bardo",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano do Q: 80/120/160/200/240 para 80/125/170/215/260",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do Q: 80% para 100% do Poder de Habilidade",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "800": {
+    "nome": "Mel",
+    "sentido": "fortalecido",
+    "fatos": [
+     {
+      "texto": "Dano subsequente do Q: 5/10/15/20/25 para 6/11/16/21/26",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano subsequente do Q: 8% para 9% do Poder de Habilidade",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano inicial do W: 35/40/45/50/55 para 35/45/55/65/75",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Escudo do W: 50/80/110/140/170 para 50/90/130/170/210",
+      "sentido": "fortalecido"
+     }
+    ]
+   },
+   "897": {
+    "nome": "K'Sante",
+    "sentido": "ajustado",
+    "fatos": [
+     {
+      "texto": "Custo do W: 45/50/55/60/65 para 45",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano do W: 45/75/105/135/165 para 45/85/125/165/205",
+      "sentido": "fortalecido"
+     },
+     {
+      "texto": "Dano extra do W: 80% para 75%",
+      "sentido": "enfraquecido"
+     }
+    ]
+   }
+  },
+  "itens": {
+   "6699": {
+    "nome": "Cicloespada Voltaica",
+    "sentido": "enfraquecido",
+    "fatos": [
+     {
+      "texto": "Dano de Firmamento (corpo a corpo): 9% para 8% da Vida atual",
+      "sentido": "enfraquecido"
+     },
+     {
+      "texto": "Dano de Firmamento (à distância): 7% para 6% da Vida atual",
+      "sentido": "enfraquecido"
+     }
+    ]
+   }
+  }
+ }
+}

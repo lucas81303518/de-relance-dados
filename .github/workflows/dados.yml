@@ -1,0 +1,59 @@
+# Vê se saiu patch do LoL e escreve os dados dele em formato-1/. Não cria lançamento (release):
+# é por eles que o app instalado se atualiza.
+name: Dados do patch
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # a cada 6 horas; quase sempre só confere e não muda nada
+  workflow_dispatch: # também dá para rodar à mão, na aba Actions
+    inputs:
+      patch:
+        description: "Refazer um patch, como 16.23. Vazio: os dois mais novos"
+        default: ""
+
+permissions:
+  contents: write # salvar o arquivo neste repositório
+  issues: write # avisar o que uma pessoa precisa conferir
+
+concurrency:
+  group: dados
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Gerar
+        env:
+          PATCH: ${{ inputs.patch }}
+        run: |
+          python3 -m gerador --todos 2 ${PATCH:+--patch "$PATCH"} --avisos "$RUNNER_TEMP/avisos.md"
+
+      - name: Salvar
+        run: |
+          git add formato-1
+          if git diff --cached --quiet; then
+            echo "Nada novo."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Dados do patch"
+          git push
+
+      - name: Avisar o que precisa de uma pessoa
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITULO: Conferir os dados do patch
+        run: |
+          [ -s "$RUNNER_TEMP/avisos.md" ] || exit 0
+          aberta=$(gh issue list --state open --limit 100 --json number,title \
+            --jq "map(select(.title == \"$TITULO\")) | .[0].number // empty")
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --body-file "$RUNNER_TEMP/avisos.md"
+          else
+            gh issue create --title "$TITULO" --body-file "$RUNNER_TEMP/avisos.md"
+          fi

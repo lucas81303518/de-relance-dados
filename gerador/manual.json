@@ -1,0 +1,68 @@
+{
+  "leia": "O que o gerador não consegue deduzir com segurança. Quando um patch mexe em algo daqui, ele abre um aviso (issue) pedindo para conferir.",
+  "curam_muito": {
+    "2": "Olaf", "8": "Vladimir", "9": "Fiddlesticks", "16": "Soraka", "19": "Warwick",
+    "36": "Dr. Mundo", "37": "Sona", "48": "Trundle", "50": "Swain", "106": "Volibear",
+    "122": "Darius", "147": "Seraphine", "154": "Zac", "233": "Briar", "234": "Viego",
+    "235": "Senna", "266": "Aatrox", "267": "Nami", "350": "Yuumi", "420": "Illaoi",
+    "517": "Sylas", "902": "Milio"
+  },
+  "escudo_que_nao_conta": {
+    "6617": "Regenerador de Pedra Lunar: só repassa o escudo que outra habilidade deu"
+  },
+  "efeitos": {
+    "critico": {"3143": "Reduz o dano dos acertos críticos"},
+    "ataques": {"3110": "Diminui a velocidade de ataque de quem está perto"},
+    "escudo": {"6695": "Enfraquece os escudos de quem você acerta"},
+    "vida": {
+      "3036": "Causa mais dano em quem tem muita vida",
+      "3153": "Cada ataque tira uma parte da vida do alvo",
+      "6653": "Queima uma parte da vida máxima do alvo"
+    },
+    "cura": {
+      "3033": "Corta a cura de quem você acerta",
+      "3075": "Corta a cura de quem ataca você",
+      "3165": "Corta a cura de quem você acerta",
+      "6609": "Corta a cura de quem você acerta"
+    },
+    "magico": {
+      "2504": "Dá um escudo contra magia que se refaz fora da luta",
+      "3102": "Bloqueia uma habilidade",
+      "3156": "Dá um escudo contra magia quando a sua vida fica baixa",
+      "3814": "Bloqueia uma habilidade",
+      "4401": "Deixa você mais resistente enquanto sofre magia"
+    },
+    "fisico": {
+      "3026": "Faz você voltar depois de morrer",
+      "3143": "Dá armadura e reduz o dano dos acertos críticos",
+      "3157": "Deixa você intocável por um instante",
+      "6333": "Espalha o dano sofrido por alguns segundos"
+    },
+    "controle": {
+      "3139": "Tira você do controle de grupo",
+      "3222": "Tira um aliado do controle de grupo"
+    },
+    "armadura deles": {"3071": "Reduz a armadura deles para o time todo"},
+    "resistencia deles": {
+      "8010": "Reduz a resistência mágica deles para o time todo",
+      "8020": "Faz quem está perto de você sofrer mais dano mágico"
+    },
+    "proteger": {
+      "3109": "Você divide o dano que essa pessoa sofre",
+      "3222": "Tira essa pessoa do controle de grupo",
+      "3504": "Acelera os ataques de quem você cura ou protege",
+      "6616": "Fortalece as habilidades de quem você cura ou protege"
+    }
+  },
+  "runas": {
+    "resistentes": {"8017": "Dilacerar"},
+    "assassinos": {"8473": "Osso Revestido"},
+    "prendem": {"5013": "Tenacidade", "8242": "Inabalável"}
+  },
+  "monstros": {
+    "DRAGON": "dragao",
+    "BARON_NASHOR": "barao",
+    "RIFTHERALD": "arauto",
+    "HORDE": "larvas"
+  }
+}
