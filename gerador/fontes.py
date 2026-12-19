@@ -132,6 +132,18 @@ class Patch:
     def runas(self) -> dict[int, dict]:
         return {r["id"]: r for r in self._do_client("perks.json", "pt_br", "perks.json")}
 
+    @cached_property
+    def angulares(self) -> list[int]:
+        """As pedras angulares, na ordem das trilhas: a primeira fileira de cada uma."""
+        estilos = self._do_client("perkstyles.json", "pt_br", "perkstyles.json")["styles"]
+        return [
+            runa
+            for estilo in estilos
+            for fileira in estilo.get("slots") or ()
+            if fileira.get("type") == "kKeyStone"
+            for runa in fileira.get("perks") or ()
+        ]
+
     def _do_client(self, guardado: str, idioma: str, nome: str):
         pasta = "plugins/rcp-be-lol-game-data/global"
         return self._cd(guardado, f"{pasta}/{idioma}/v1/{nome}")

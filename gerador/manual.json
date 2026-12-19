@@ -59,6 +59,7 @@
     "assassinos": {"8473": "Osso Revestido"},
     "prendem": {"5013": "Tenacidade", "8242": "Inabalável"}
   },
+  "runas_de_mana": {"8226": "Faixa de Fluxo de Mana", "8009": "Presença de Espírito"},
   "monstros": {
     "DRAGON": "dragao",
     "BARON_NASHOR": "barao",

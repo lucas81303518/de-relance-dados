@@ -7,7 +7,7 @@ O que mudou perto de uma regra escrita à mão vira um aviso para uma pessoa con
 import re
 import unicodedata
 
-from .fontes import Patch
+from .fontes import Patch, SemArquivo
 from .formulas import fnv
 from .itens import do_mapa, texto
 
@@ -161,6 +161,47 @@ def tracos(patch: Patch, manual: dict) -> dict[str, list[dict]]:
     return dict(sorted(por_campeao.items(), key=lambda par: int(par[0])))
 
 
+# "Tempo de Recarga: 20 - 8s", "Tempo de Recarga: <scaleLevel>75s – 40</scaleLevel>s" e
+# "Tempo de Recarga da restauração por dano: 8s". Com dois números, vai do nível 1 ao 18.
+_RECARGA_DA_RUNA = re.compile(
+    r"Tempo de Recarga[^:.\d]{0,40}:\s*(\d+(?:[.,]\d+)?)\s*s?\s*(?:[-–]\s*(\d+(?:[.,]\d+)?)\s*s?)?"
+)
+
+
+def recarga_da_runa(texto: str) -> list[int | float]:
+    """A recarga que o texto do jogo diz, em segundos. Vazia quando ele não diz nenhuma."""
+    achado = _RECARGA_DA_RUNA.search(re.sub(r"<[^>]+>", " ", texto or ""))
+    if not achado:
+        return []
+    numeros = [float(n.replace(",", ".")) for n in achado.groups() if n]
+    return [int(n) if n == int(n) else n for n in numeros]
+
+
+def _runas_das_habilidades(patch: Patch, manual: dict) -> dict[str, dict]:
+    """As pedras angulares do jogo e as runas de mana da tabela à mão, com a recarga de cada uma."""
+    papeis = dict.fromkeys(patch.angulares, "angular")
+    papeis |= {int(i): "mana" for i in manual["runas_de_mana"] if int(i) in patch.runas}
+    return {
+        str(runa): {"papel": papel, "recarga": recarga_da_runa(patch.runas[runa]["longDesc"])}
+        for runa, papel in papeis.items()
+        if runa in patch.runas
+    }
+
+
+def habilidades(patch: Patch) -> dict:
+    """Para a seleção: o recurso e o custo e a recarga de Q, W, E e R de cada campeão, e a recarga
+    das pedras angulares e das runas de mana. Campeão que não dá para ler fica de fora."""
+    from .campeoes import numeros
+
+    campeoes = {}
+    for id_, campeao in sorted(patch.campeoes.items()):
+        try:
+            campeoes[str(id_)] = numeros(patch.campeao(campeao["alias"]))
+        except (SemArquivo, KeyError, TypeError, ValueError, AttributeError, IndexError):
+            continue
+    return campeoes
+
+
 def visao(manual: dict) -> dict:
     """Os lugares de sentinela do guia de cada rota, como estão na tabela à mão, sem a explicação
     para quem a edita. Não dependem do patch, mas mudam quando a Riot mexe no mapa."""
@@ -184,6 +225,10 @@ def montar(patch: Patch, manual: dict) -> dict:
         "contra_controle": contra_controle(patch),
         "tracos": tracos(patch, manual),
         "visao": visao(manual),
+        "habilidades": {
+            "campeoes": habilidades(patch),
+            "runas": _runas_das_habilidades(patch, manual),
+        },
     }
 
 
@@ -239,6 +284,28 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
                 avisos.append(f"A runa {nome} ({id_}) saiu do jogo: rever `runas`.")
             elif velha and velha.get("longDesc") != nova.get("longDesc"):
                 avisos.append(f"O texto da runa {nome} ({id_}) mudou: rever `runas`.")
+    avisos += _conferir_runas_das_habilidades(antes, depois, manual)
+    return avisos
+
+
+def _conferir_runas_das_habilidades(antes: Patch, depois: Patch, manual: dict) -> list[str]:
+    """A recarga sai do texto da runa: texto novo ou runa nova pedem os olhos de uma pessoa."""
+    avisos = []
+    velhas = _runas_das_habilidades(antes, manual)
+    for id_, runa in _runas_das_habilidades(depois, manual).items():
+        nome = depois.runas[int(id_)].get("name", id_)
+        if id_ not in velhas:
+            avisos.append(
+                f"Runa nova em `habilidades`: {nome} ({id_}), recarga lida {runa['recarga']}."
+            )
+        elif antes.runas[int(id_)].get("longDesc") != depois.runas[int(id_)].get("longDesc"):
+            avisos.append(
+                f"O texto da runa {nome} ({id_}) mudou: conferir a recarga lida "
+                f"{runa['recarga']} em `habilidades`."
+            )
+    for id_, nome in manual["runas_de_mana"].items():
+        if int(id_) not in depois.runas:
+            avisos.append(f"A runa {nome} ({id_}) saiu do jogo: tirar de `runas_de_mana`.")
     return avisos
 
 

@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import logging
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -28,6 +29,8 @@ _MAX_FALHAS = 0.2  # daí em diante o problema é do gerador, não de um campeã
 _MAIOR_TEXTO = 200
 _MAIOR_ARQUIVO = 256 * 1024
 _SENTIDOS = {1: "fortalecido", -1: "enfraquecido", 0: "ajustado"}
+# Uma lista só de números numa linha: sem isso, cada número das habilidades ocupava uma.
+_SO_NUMEROS = re.compile(r"\[\n\s*(-?[\d.]+(?:,\n\s*-?[\d.]+)*)\n\s*\]")
 
 
 def _receita() -> str:
@@ -148,11 +151,18 @@ def _conferir(conteudo: dict) -> None:
     tabelas += ("corta_cura", "contra_controle", "tracos")
     if vazias := [nome for nome in tabelas if not conteudo["regras"][nome]]:
         raise RuntimeError(f"tabela vazia: {', '.join(vazias)}")
+    if not all(conteudo["regras"]["habilidades"].values()):
+        raise RuntimeError("tabela vazia: habilidades")
+
+
+def _numa_linha(achado: re.Match) -> str:
+    return "[" + ", ".join(numero.strip() for numero in achado[1].split(",")) + "]"
 
 
 def _gravar(arquivo: Path, conteudo: dict) -> None:
     _conferir(conteudo)
     texto = json.dumps(conteudo, ensure_ascii=False, indent=1) + "\n"
+    texto = _SO_NUMEROS.sub(_numa_linha, texto)
     if len(texto.encode()) > _MAIOR_ARQUIVO:
         raise RuntimeError("o arquivo passou do tamanho que o app aceita")
     arquivo.parent.mkdir(parents=True, exist_ok=True)

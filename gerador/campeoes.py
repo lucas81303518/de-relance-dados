@@ -202,6 +202,50 @@ class Campeao:
         return lista
 
 
+_RECURSOS = {0: "mana", 1: "energia"}  # o resto (Fúria, Coragem, nenhum) não tem custo a contar
+_CAMPOS_DO_RECURSO = ("inicial", "por_nivel", "regeneracao", "regeneracao_por_nivel")
+
+
+def _valor(numero: float) -> int | float:
+    """Como o jogo mostra: até duas casas, e inteiro quando é inteiro."""
+    arredondado = round(numero, 2)
+    return int(arredondado) if arredondado == int(arredondado) else arredondado
+
+
+def _por_posto(valores: list[float]) -> list[int | float]:
+    """Um número só quando é o mesmo em todos os postos: o arquivo fica menor."""
+    lista = [_valor(valor) for valor in valores]
+    return lista[:1] if len(set(lista)) == 1 else lista
+
+
+def numeros(arquivo: dict) -> dict:
+    """Para a seleção (como usar as habilidades): o recurso do campeão e, de Q, W, E e R, o custo
+    e a recarga de cada posto. A regeneração vem por 5 segundos, como o jogo mostra."""
+    campeao = Campeao(arquivo)
+    recurso = campeao.ficha.get("primaryAbilityResource") or {}
+    tipo = _RECURSOS.get(recurso.get("arType") or 0, "outro")
+    if not _numero(recurso.get(_RECURSO[0][0])):
+        tipo = "outro"  # sem nada a gastar (Garen): o arquivo do jogo diz "mana" com zero
+    saida: dict = {"recurso": tipo}
+    if tipo != "outro":
+        for nome, (campo, _, vezes) in zip(_CAMPOS_DO_RECURSO, _RECURSO, strict=True):
+            saida[nome] = _valor(_numero(recurso.get(campo)) * vezes)
+    for letra in LETRAS:
+        nomes = campeao.letras.get(letra) or ()
+        if not nomes:
+            continue
+        habilidade = campeao.habilidades[nomes[0]]
+        gerais = habilidade.gerais(habilidade.niveis or POSTOS[letra])
+        parte = {"recarga": _por_posto(gerais["recarga"][1])}
+        if tipo != "outro" and any(gerais["custo"][1]):
+            parte["custo"] = _por_posto(gerais["custo"][1])
+        saida[letra] = parte
+    if tipo != "outro" and not any("custo" in saida.get(letra, {}) for letra in LETRAS):
+        # Mana na ficha e nenhuma habilidade que a gaste (Viego): na seleção, não há o que contar.
+        return {"recurso": "outro", **{letra: saida[letra] for letra in LETRAS if letra in saida}}
+    return saida
+
+
 def _onde(letra: str) -> str:
     return f"do {letra}" if letra else "da passiva"
 
