@@ -6,242 +6,39 @@
  "origem": {
   "jogo": "16.23.8418428+branch.releases-16-23.content.release",
   "anterior": "16.22.8348910+branch.releases-16-22.content.release",
-  "receita": "2f7a5195701ed93b"
+  "receita": "48ede4bcd8502a4d"
  },
  "regras": {
-  "curam_muito": [
-   2,
-   8,
-   9,
-   16,
-   19,
-   36,
-   37,
-   48,
-   50,
-   106,
-   122,
-   147,
-   154,
-   233,
-   234,
-   235,
-   266,
-   267,
-   350,
-   420,
-   517,
-   902
-  ],
+  "curam_muito": [2, 8, 9, 16, 19, 36, 37, 48, 50, 106, 122, 147, 154, 233, 234, 235, 266, 267, 350, 420, 517, 902],
   "grupos": {
-   "Items/ItemGroups/MythicItems": [
-    3802,
-    4635,
-    4636
-   ],
-   "Items/ItemGroups/StopwatchGroup": [
-    2420,
-    2421
-   ],
-   "anular": [
-    3102,
-    3814,
-    4632
-   ],
-   "botas": [
-    1001,
-    2422,
-    3006,
-    3008,
-    3009,
-    3010,
-    3013,
-    3020,
-    3047,
-    3111,
-    3117,
-    3158,
-    3168,
-    3170,
-    3171,
-    3172,
-    3173,
-    3174,
-    3175,
-    3176
-   ],
-   "botas sem efeito ativo": [
-    1001,
-    2422,
-    3006,
-    3008,
-    3009,
-    3010,
-    3013,
-    3020,
-    3047,
-    3111,
-    3117,
-    3158,
-    3168,
-    3176
-   ],
-   "doran": [
-    1054,
-    1055,
-    1056,
-    1086,
-    1101,
-    1102,
-    1103,
-    1105,
-    1106,
-    1107,
-    1120,
-    3865,
-    3866,
-    3867,
-    3869,
-    3870,
-    3871,
-    3876,
-    3877
-   ],
-   "espinhos": [
-    3075,
-    3076
-   ],
-   "eternidade": [
-    3803,
-    6657
-   ],
-   "glória": [
-    1082,
-    3041
-   ],
-   "guardião": [
-    2051,
-    3112,
-    3177,
-    3184
-   ],
-   "hidras": [
-    3074,
-    3077,
-    3748,
-    6631,
-    6698
-   ],
-   "imolação": [
-    3068,
-    6660,
-    6664
-   ],
-   "impulso": [
-    3002,
-    3742
-   ],
-   "itens de ouro": [
-    1101,
-    1102,
-    1103,
-    1105,
-    1106,
-    1107,
-    3865,
-    3866,
-    3867,
-    3869,
-    3870,
-    3871,
-    3876,
-    3877
-   ],
-   "lágrima": [
-    2526,
-    3003,
-    3004,
-    3070,
-    3119
-   ],
-   "lâmina arcana": [
-    2510,
-    3057,
-    3078,
-    3100,
-    3508,
-    3877,
-    6662
-   ],
-   "mercúrio": [
-    3139,
-    3140
-   ],
-   "penetração de armadura": [
-    3033,
-    3035,
-    3036,
-    3071,
-    3302,
-    6694
-   ],
-   "penetração mágica": [
-    3135,
-    3137,
-    3302,
-    4630,
-    8010
-   ],
-   "poções": [
-    2003,
-    2031,
-    2033
-   ],
-   "salva-vidas": [
-    2525,
-    3003,
-    3040,
-    3053,
-    3155,
-    3156,
-    6673
-   ],
-   "{29affd88}": [
-    3004,
-    3042
-   ],
-   "{2bb000ae}": [
-    3003,
-    3040
-   ],
-   "{3aa8b165}": [
-    1101,
-    1102,
-    1103,
-    1105,
-    1106,
-    1107
-   ],
-   "{9d42d534}": [
-    3119,
-    3121
-   ],
-   "{f842a497}": [
-    2526,
-    2530
-   ]
+   "Items/ItemGroups/MythicItems": [3802, 4635, 4636],
+   "Items/ItemGroups/StopwatchGroup": [2420, 2421],
+   "anular": [3102, 3814, 4632],
+   "botas": [1001, 2422, 3006, 3008, 3009, 3010, 3013, 3020, 3047, 3111, 3117, 3158, 3168, 3170, 3171, 3172, 3173, 3174, 3175, 3176],
+   "botas sem efeito ativo": [1001, 2422, 3006, 3008, 3009, 3010, 3013, 3020, 3047, 3111, 3117, 3158, 3168, 3176],
+   "doran": [1054, 1055, 1056, 1086, 1101, 1102, 1103, 1105, 1106, 1107, 1120, 3865, 3866, 3867, 3869, 3870, 3871, 3876, 3877],
+   "espinhos": [3075, 3076],
+   "eternidade": [3803, 6657],
+   "glória": [1082, 3041],
+   "guardião": [2051, 3112, 3177, 3184],
+   "hidras": [3074, 3077, 3748, 6631, 6698],
+   "imolação": [3068, 6660, 6664],
+   "impulso": [3002, 3742],
+   "itens de ouro": [1101, 1102, 1103, 1105, 1106, 1107, 3865, 3866, 3867, 3869, 3870, 3871, 3876, 3877],
+   "lágrima": [2526, 3003, 3004, 3070, 3119],
+   "lâmina arcana": [2510, 3057, 3078, 3100, 3508, 3877, 6662],
+   "mercúrio": [3139, 3140],
+   "penetração de armadura": [3033, 3035, 3036, 3071, 3302, 6694],
+   "penetração mágica": [3135, 3137, 3302, 4630, 8010],
+   "poções": [2003, 2031, 2033],
+   "salva-vidas": [2525, 3003, 3040, 3053, 3155, 3156, 6673],
+   "{29affd88}": [3004, 3042],
+   "{2bb000ae}": [3003, 3040],
+   "{3aa8b165}": [1101, 1102, 1103, 1105, 1106, 1107],
+   "{9d42d534}": [3119, 3121],
+   "{f842a497}": [2526, 2530]
   },
-  "dao_escudo": [
-   2504,
-   3040,
-   3053,
-   3072,
-   3121,
-   3156,
-   3190,
-   6673,
-   6692
-  ],
+  "dao_escudo": [2504, 3040, 3053, 3072, 3121, 3156, 3190, 6673, 6692],
   "efeitos": {
    "critico": {
     "3143": "Reduz o dano dos acertos críticos"
@@ -295,16 +92,9 @@
    }
   },
   "runas": {
-   "resistentes": [
-    8017
-   ],
-   "assassinos": [
-    8473
-   ],
-   "prendem": [
-    5013,
-    8242
-   ]
+   "resistentes": [8017],
+   "assassinos": [8473],
+   "prendem": [5013, 8242]
   },
   "apelidos": {
    "nunuwillump": "nunu"
@@ -342,25 +132,8 @@
     "barao_volta": 360
    }
   },
-  "corta_cura": [
-   3011,
-   3033,
-   3075,
-   3076,
-   3123,
-   3165,
-   3916,
-   6609
-  ],
-  "contra_controle": [
-   2517,
-   3053,
-   3091,
-   3111,
-   3139,
-   3140,
-   3173
-  ],
+  "corta_cura": [3011, 3033, 3075, 3076, 3123, 3165, 3916, 6609],
+  "contra_controle": [2517, 3053, 3091, 3111, 3139, 3140, 3173],
   "tracos": {
    "3": [
     {
@@ -1389,6 +1162,3855 @@
        "para": "vermelho"
       }
      ]
+    }
+   }
+  },
+  "habilidades": {
+   "campeoes": {
+    "1": {
+     "recurso": "mana",
+     "inicial": 418,
+     "por_nivel": 25,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [4],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [7],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [0],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [130, 115, 100],
+      "custo": [100]
+     }
+    },
+    "2": {
+     "recurso": "mana",
+     "inicial": 316,
+     "por_nivel": 50,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [9],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "3": {
+     "recurso": "mana",
+     "inicial": 410,
+     "por_nivel": 40,
+     "regeneracao": 9.5,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [180, 160, 140],
+      "custo": [100]
+     }
+    },
+    "4": {
+     "recurso": "mana",
+     "inicial": 333,
+     "por_nivel": 39,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6, 5.75, 5.5, 5.25, 5],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "W": {
+      "recarga": [6],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [0]
+     },
+     "R": {
+      "recarga": [170, 140, 110],
+      "custo": [100]
+     }
+    },
+    "5": {
+     "recurso": "mana",
+     "inicial": 274,
+     "por_nivel": 55,
+     "regeneracao": 7.25,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [11],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "6": {
+     "recurso": "mana",
+     "inicial": 340,
+     "por_nivel": 45,
+     "regeneracao": 7.25,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [70]
+     },
+     "W": {
+      "recarga": [12, 9, 6, 3, 0],
+      "custo": [40, 30, 20, 10, 0]
+     },
+     "E": {
+      "recarga": [16, 15.5, 15, 14.5, 14],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [100]
+     }
+    },
+    "7": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 25,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [15, 13.75, 12.5, 11.25, 10],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [14, 13.25, 12.5, 11.75, 11],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [45, 35, 25]
+     }
+    },
+    "8": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [9, 7.9, 6.8, 5.7, 4.6]
+     },
+     "W": {
+      "recarga": [28, 25, 22, 19, 16]
+     },
+     "E": {
+      "recarga": [13, 11, 9, 7, 5]
+     },
+     "R": {
+      "recarga": [120]
+     }
+    },
+    "9": {
+     "recurso": "mana",
+     "inicial": 500,
+     "por_nivel": 28,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [15, 14.5, 14, 13.5, 13],
+      "custo": [65]
+     },
+     "W": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [140, 110, 80],
+      "custo": [100]
+     }
+    },
+    "10": {
+     "recurso": "mana",
+     "inicial": 330,
+     "por_nivel": 50,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "W": {
+      "recarga": [15],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [8, 7.5, 7, 6.5, 6]
+     },
+     "R": {
+      "recarga": [140, 110, 80],
+      "custo": [100, 50, 0]
+     }
+    },
+    "11": {
+     "recurso": "mana",
+     "inicial": 251,
+     "por_nivel": 42,
+     "regeneracao": 7.25,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [20, 19.5, 19, 18.5, 18],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [14]
+     },
+     "R": {
+      "recarga": [85],
+      "custo": [100]
+     }
+    },
+    "12": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 40,
+     "regeneracao": 8.5,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "13": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 70,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [5],
+      "custo": [40, 38, 36, 34, 32]
+     },
+     "W": {
+      "recarga": [11, 10.5, 10, 9.5, 9],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "E": {
+      "recarga": [3.5, 3.25, 3, 2.75, 2.5],
+      "custo": [40, 50, 60, 70, 80]
+     },
+     "R": {
+      "recarga": [180, 160, 140],
+      "custo": [100]
+     }
+    },
+    "14": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 52,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [45]
+     },
+     "W": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [75, 80, 85, 90, 95]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [35, 40, 45, 50, 55]
+     },
+     "R": {
+      "recarga": [140, 100, 60],
+      "custo": [100]
+     }
+    },
+    "15": {
+     "recurso": "mana",
+     "inicial": 340,
+     "por_nivel": 45,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [24, 22.5, 21, 19.5, 18]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "16": {
+     "recurso": "mana",
+     "inicial": 425,
+     "por_nivel": 40,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [8, 7, 6, 5, 4],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "W": {
+      "recarga": [6, 5, 4, 3, 2],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "E": {
+      "recarga": [20, 19, 18, 17, 16],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "R": {
+      "recarga": [150, 135, 120],
+      "custo": [100]
+     }
+    },
+    "17": {
+     "recurso": "mana",
+     "inicial": 334,
+     "por_nivel": 25,
+     "regeneracao": 9.6,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [7],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "W": {
+      "recarga": [14],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [0]
+     },
+     "R": {
+      "recarga": [0.25],
+      "custo": [75, 55, 35]
+     }
+    },
+    "18": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 32,
+     "regeneracao": 7.2,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [20, 19, 18, 17, 16],
+      "custo": [15, 20, 25, 30, 35]
+     },
+     "W": {
+      "recarga": [22, 20, 18, 16, 14],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "E": {
+      "recarga": [16, 15.5, 15, 14.5, 14],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [100],
+      "custo": [100]
+     }
+    },
+    "19": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 35,
+     "regeneracao": 7.45,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [80, 85, 90, 95, 100]
+     },
+     "W": {
+      "recarga": [80, 70, 60, 50, 40],
+      "custo": [55]
+     },
+     "E": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [110, 90, 70],
+      "custo": [100]
+     }
+    },
+    "20": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 42,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [14],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [110, 100, 90],
+      "custo": [100]
+     }
+    },
+    "21": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 40,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [45]
+     },
+     "E": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [80]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "22": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 35,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.65,
+     "Q": {
+      "recarga": [0],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [18, 14.5, 11, 7.5, 4],
+      "custo": [75, 70, 65, 60, 55]
+     },
+     "E": {
+      "recarga": [5]
+     },
+     "R": {
+      "recarga": [100, 80, 60],
+      "custo": [100]
+     }
+    },
+    "23": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [12]
+     },
+     "W": {
+      "recarga": [14]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "24": {
+     "recurso": "mana",
+     "inicial": 339,
+     "por_nivel": 52,
+     "regeneracao": 8.2,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [30]
+     },
+     "E": {
+      "recarga": [17, 15, 13, 11, 9],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "R": {
+      "recarga": [110, 100, 90],
+      "custo": [100]
+     }
+    },
+    "25": {
+     "recurso": "mana",
+     "inicial": 340,
+     "por_nivel": 60,
+     "regeneracao": 11,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [0],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "E": {
+      "recarga": [26, 23.5, 21, 18.5, 16],
+      "custo": [80]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "26": {
+     "recurso": "mana",
+     "inicial": 452,
+     "por_nivel": 50,
+     "regeneracao": 11.35,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [14, 12, 10, 8, 6],
+      "custo": [35]
+     },
+     "E": {
+      "recarga": [15],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [120, 90, 60],
+      "custo": [125, 150, 175]
+     }
+    },
+    "27": {
+     "recurso": "mana",
+     "inicial": 330,
+     "por_nivel": 45,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.55,
+     "Q": {
+      "recarga": [0],
+      "custo": [13]
+     },
+     "W": {
+      "recarga": [17, 16, 15, 14, 13],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "R": {
+      "recarga": [100],
+      "custo": [100]
+     }
+    },
+    "28": {
+     "recurso": "mana",
+     "inicial": 315,
+     "por_nivel": 42,
+     "regeneracao": 8.11,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [4],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [8],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "29": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 40,
+     "regeneracao": 7.25,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [16],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [70]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "R": {
+      "recarga": [90],
+      "custo": [100]
+     }
+    },
+    "30": {
+     "recurso": "mana",
+     "inicial": 467,
+     "por_nivel": 31,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [0],
+      "custo": [20, 25, 30, 35, 40]
+     },
+     "W": {
+      "recarga": [15],
+      "custo": [70]
+     },
+     "E": {
+      "recarga": [0.5],
+      "custo": [30, 42, 54, 66, 78]
+     },
+     "R": {
+      "recarga": [200, 180, 160],
+      "custo": [100]
+     }
+    },
+    "31": {
+     "recurso": "mana",
+     "inicial": 270,
+     "por_nivel": 60,
+     "regeneracao": 7.2,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [6],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [11, 10.5, 10, 9.5, 9],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [8, 7, 6, 5, 4],
+      "custo": [30]
+     },
+     "R": {
+      "recarga": [80, 70, 60],
+      "custo": [100]
+     }
+    },
+    "32": {
+     "recurso": "mana",
+     "inicial": 285,
+     "por_nivel": 40,
+     "regeneracao": 7.4,
+     "regeneracao_por_nivel": 0.55,
+     "Q": {
+      "recarga": [3],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [1],
+      "custo": [8]
+     },
+     "E": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [35]
+     },
+     "R": {
+      "recarga": [150, 125, 100],
+      "custo": [100, 150, 200]
+     }
+    },
+    "33": {
+     "recurso": "mana",
+     "inicial": 310,
+     "por_nivel": 33,
+     "regeneracao": 7.85,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [12, 10.5, 9, 7.5, 6],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [7],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "34": {
+     "recurso": "mana",
+     "inicial": 495,
+     "por_nivel": 45,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [80, 85, 90, 95, 100]
+     },
+     "W": {
+      "recarga": [17],
+      "custo": [70]
+     },
+     "E": {
+      "recarga": [4],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [4, 3, 2],
+      "custo": [60]
+     }
+    },
+    "35": {
+     "recurso": "mana",
+     "inicial": 297,
+     "por_nivel": 40,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.35,
+     "Q": {
+      "recarga": [13, 12.5, 12, 11.5, 11],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [15],
+      "custo": [70, 65, 60, 55, 50]
+     },
+     "E": {
+      "recarga": [8],
+      "custo": [75]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "36": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [4]
+     },
+     "W": {
+      "recarga": [17, 16.5, 16, 15.5, 15]
+     },
+     "E": {
+      "recarga": [9, 8.25, 7.5, 6.75, 6]
+     },
+     "R": {
+      "recarga": [120]
+     }
+    },
+    "37": {
+     "recurso": "mana",
+     "inicial": 340,
+     "por_nivel": 45,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [8],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [80, 85, 90, 95, 100]
+     },
+     "E": {
+      "recarga": [14],
+      "custo": [65]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "38": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 87,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [7],
+      "custo": [1]
+     },
+     "E": {
+      "recarga": [21, 20, 19, 18, 17],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [5, 3.5, 2],
+      "custo": [40]
+     }
+    },
+    "39": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 50,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [15]
+     },
+     "W": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [16, 14.5, 13, 11.5, 10],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [125, 105, 85],
+      "custo": [100]
+     }
+    },
+    "40": {
+     "recurso": "mana",
+     "inicial": 360,
+     "por_nivel": 50,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [14],
+      "custo": [90, 95, 100, 105, 110]
+     },
+     "W": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "R": {
+      "recarga": [130, 115, 100],
+      "custo": [100]
+     }
+    },
+    "41": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 60,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [4.5],
+      "custo": [50, 45, 40, 35, 30]
+     },
+     "W": {
+      "recarga": [22, 20, 18, 16, 14],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [0]
+     },
+     "R": {
+      "recarga": [160, 140, 120],
+      "custo": [100]
+     }
+    },
+    "42": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 40,
+     "regeneracao": 7.4,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [80, 85, 90, 95, 100]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [2],
+      "custo": [35]
+     }
+    },
+    "43": {
+     "recurso": "mana",
+     "inicial": 374,
+     "por_nivel": 40,
+     "regeneracao": 13,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [40, 50, 60, 70, 80]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [40, 38, 36, 34]
+     }
+    },
+    "44": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 60,
+     "regeneracao": 8.5,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [3],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [15],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [180, 150, 120],
+      "custo": [100]
+     }
+    },
+    "45": {
+     "recurso": "mana",
+     "inicial": 490,
+     "por_nivel": 26,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6, 5.5, 5, 4.5, 4],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [20, 18.5, 17, 15.5, 14],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "R": {
+      "recarga": [120, 90, 60],
+      "custo": [100]
+     }
+    },
+    "48": {
+     "recurso": "mana",
+     "inicial": 340,
+     "por_nivel": 45,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [3.5],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [21, 19.5, 18, 16.5, 15],
+      "custo": [75]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "50": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 29,
+     "regeneracao": 10,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [20, 19, 18, 17, 16],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [120],
+      "custo": [100]
+     }
+    },
+    "51": {
+     "recurso": "mana",
+     "inicial": 315,
+     "por_nivel": 40,
+     "regeneracao": 7.4,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "W": {
+      "recarga": [0.5],
+      "custo": [20]
+     },
+     "E": {
+      "recarga": [16, 14, 12, 10, 8],
+      "custo": [75]
+     },
+     "R": {
+      "recarga": [90],
+      "custo": [100]
+     }
+    },
+    "53": {
+     "recurso": "mana",
+     "inicial": 267,
+     "por_nivel": 40,
+     "regeneracao": 8.5,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [20, 19, 18, 17, 16],
+      "custo": [100]
+     },
+     "W": {
+      "recarga": [15],
+      "custo": [75]
+     },
+     "E": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [25]
+     },
+     "R": {
+      "recarga": [60, 40, 20],
+      "custo": [100]
+     }
+    },
+    "54": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 60,
+     "regeneracao": 7.3,
+     "regeneracao_por_nivel": 0.55,
+     "Q": {
+      "recarga": [8],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "W": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "E": {
+      "recarga": [7],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [130, 115, 100],
+      "custo": [100]
+     }
+    },
+    "55": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [11, 10, 9, 8, 7]
+     },
+     "W": {
+      "recarga": [15, 14, 13, 12, 11]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8]
+     },
+     "R": {
+      "recarga": [75, 60, 45]
+     }
+    },
+    "56": {
+     "recurso": "mana",
+     "inicial": 275,
+     "por_nivel": 35,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [8],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [160, 130, 100],
+      "custo": [100]
+     }
+    },
+    "57": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 43,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [130, 110, 90],
+      "custo": [100]
+     }
+    },
+    "58": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [7]
+     },
+     "W": {
+      "recarga": [16, 14, 12, 10, 8]
+     },
+     "E": {
+      "recarga": [16, 14.5, 13, 11.5, 10]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "59": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 55,
+     "regeneracao": 6.5,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "W": {
+      "recarga": [9],
+      "custo": [30]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [55]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "60": {
+     "recurso": "mana",
+     "inicial": 324,
+     "por_nivel": 50,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6],
+      "custo": [80, 85, 90, 95, 100]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [3]
+     }
+    },
+    "61": {
+     "recurso": "mana",
+     "inicial": 418,
+     "por_nivel": 25,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [35]
+     },
+     "W": {
+      "recarga": [7],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [9],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [110, 95, 80],
+      "custo": [100]
+     }
+    },
+    "62": {
+     "recurso": "mana",
+     "inicial": 330,
+     "por_nivel": 65,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [22, 21, 20, 19, 18],
+      "custo": [60, 55, 50, 45, 40]
+     },
+     "E": {
+      "recarga": [10, 9.25, 8.5, 7.75, 7],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "R": {
+      "recarga": [130, 110, 90],
+      "custo": [100]
+     }
+    },
+    "63": {
+     "recurso": "mana",
+     "inicial": 469,
+     "por_nivel": 21,
+     "regeneracao": 11,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [70]
+     },
+     "W": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "64": {
+     "recurso": "energia",
+     "inicial": 200,
+     "por_nivel": 0,
+     "regeneracao": 50,
+     "regeneracao_por_nivel": 0,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [8],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [8],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [110, 85, 60]
+     }
+    },
+    "67": {
+     "recurso": "mana",
+     "inicial": 232,
+     "por_nivel": 35,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [6, 5, 4, 3, 2],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [0]
+     },
+     "E": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [80]
+     }
+    },
+    "68": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6]
+     },
+     "W": {
+      "recarga": [6]
+     },
+     "E": {
+      "recarga": [0.5]
+     },
+     "R": {
+      "recarga": [130, 105, 80]
+     }
+    },
+    "69": {
+     "recurso": "mana",
+     "inicial": 450,
+     "por_nivel": 40,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [3.5],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [24, 22, 20, 18, 16],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [0.75],
+      "custo": [45]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "72": {
+     "recurso": "mana",
+     "inicial": 320,
+     "por_nivel": 40,
+     "regeneracao": 7.2,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [8, 6.75, 5.5, 4.25, 3],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [22, 21, 20, 19, 18],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "74": {
+     "recurso": "mana",
+     "inicial": 385,
+     "por_nivel": 20,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [1],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "E": {
+      "recarga": [11],
+      "custo": [85]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [100]
+     }
+    },
+    "75": {
+     "recurso": "mana",
+     "inicial": 326,
+     "por_nivel": 62,
+     "regeneracao": 7.45,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [7.5, 6.5, 5.5, 4.5, 3.5],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [80]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "76": {
+     "recurso": "mana",
+     "inicial": 295,
+     "por_nivel": 45,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [3]
+     }
+    },
+    "77": {
+     "recurso": "mana",
+     "inicial": 271,
+     "por_nivel": 50,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [6],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [6],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [6],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [6],
+      "custo": [40]
+     }
+    },
+    "78": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 45,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [8, 7, 6, 5, 4],
+      "custo": [35, 40, 45, 50, 55]
+     },
+     "W": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "79": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 47,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [80]
+     },
+     "W": {
+      "recarga": [5],
+      "custo": [30]
+     },
+     "E": {
+      "recarga": [14, 13.5, 13, 12.5, 12],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [100]
+     }
+    },
+    "80": {
+     "recurso": "mana",
+     "inicial": 317,
+     "por_nivel": 31,
+     "regeneracao": 7.35,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [11, 10.25, 9.5, 8.75, 8],
+      "custo": [25]
+     },
+     "W": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [55]
+     },
+     "E": {
+      "recarga": [22, 21, 20, 19, 18],
+      "custo": [80]
+     },
+     "R": {
+      "recarga": [180, 165, 150],
+      "custo": [100]
+     }
+    },
+    "81": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 70,
+     "regeneracao": 8.5,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [5.5, 5.25, 5, 4.75, 4.5],
+      "custo": [28, 31, 34, 37, 40]
+     },
+     "W": {
+      "recarga": [8],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [26, 23, 20, 17, 14],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "82": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [8, 7, 6, 5, 4]
+     },
+     "W": {
+      "recarga": [12, 11, 10, 9, 8]
+     },
+     "E": {
+      "recarga": [16, 14, 12, 10, 8]
+     },
+     "R": {
+      "recarga": [120, 110, 100]
+     }
+    },
+    "83": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 60,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [6, 5.5, 5, 4.5, 4],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [70]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [160, 130, 100],
+      "custo": [100]
+     }
+    },
+    "84": {
+     "recurso": "energia",
+     "inicial": 200,
+     "por_nivel": 0,
+     "regeneracao": 50,
+     "regeneracao_por_nivel": 0,
+     "Q": {
+      "recarga": [1.5],
+      "custo": [110, 100, 90, 80, 70]
+     },
+     "W": {
+      "recarga": [20, 19, 18, 17, 16]
+     },
+     "E": {
+      "recarga": [16, 14.5, 13, 11.5, 10],
+      "custo": [30]
+     },
+     "R": {
+      "recarga": [120, 90, 60]
+     }
+    },
+    "85": {
+     "recurso": "energia",
+     "inicial": 200,
+     "por_nivel": 0,
+     "regeneracao": 50,
+     "regeneracao_por_nivel": 0,
+     "Q": {
+      "recarga": [7, 6.25, 5.5, 4.75, 4],
+      "custo": [60, 55, 50, 45, 40]
+     },
+     "W": {
+      "recarga": [13, 11.25, 9.5, 7.75, 6],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [80]
+     },
+     "R": {
+      "recarga": [120]
+     }
+    },
+    "86": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [8]
+     },
+     "W": {
+      "recarga": [22, 19.5, 17, 14.5, 12]
+     },
+     "E": {
+      "recarga": [9, 8.25, 7.5, 6.75, 6]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "89": {
+     "recurso": "mana",
+     "inicial": 302,
+     "por_nivel": 40,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [5],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [12, 10.5, 9, 7.5, 6],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [90, 75, 60],
+      "custo": [100]
+     }
+    },
+    "90": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 28,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [8],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "R": {
+      "recarga": [140, 110, 80],
+      "custo": [100]
+     }
+    },
+    "91": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 37,
+     "regeneracao": 7.6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [0]
+     },
+     "R": {
+      "recarga": [100, 80, 60],
+      "custo": [100]
+     }
+    },
+    "92": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [13]
+     },
+     "W": {
+      "recarga": [11, 10, 9, 8, 7]
+     },
+     "E": {
+      "recarga": [10, 9, 8, 7, 6]
+     },
+     "R": {
+      "recarga": [120, 90, 60]
+     }
+    },
+    "96": {
+     "recurso": "mana",
+     "inicial": 325,
+     "por_nivel": 40,
+     "regeneracao": 8.75,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [7],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [17],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [40, 55, 70, 85, 100]
+     },
+     "R": {
+      "recarga": [2, 1.5, 1],
+      "custo": [40]
+     }
+    },
+    "98": {
+     "recurso": "energia",
+     "inicial": 400,
+     "por_nivel": 0,
+     "regeneracao": 50,
+     "regeneracao_por_nivel": 0,
+     "Q": {
+      "recarga": [8, 7.25, 6.5, 5.75, 5],
+      "custo": [140, 130, 120, 110, 100]
+     },
+     "W": {
+      "recarga": [16, 14.5, 13, 11.5, 10],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [18, 16, 14, 12, 10],
+      "custo": [150]
+     },
+     "R": {
+      "recarga": [200, 180, 160]
+     }
+    },
+    "99": {
+     "recurso": "mana",
+     "inicial": 440,
+     "por_nivel": 23.5,
+     "regeneracao": 9,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [0],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "R": {
+      "recarga": [60, 50, 40],
+      "custo": [100]
+     }
+    },
+    "101": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 22,
+     "regeneracao": 6.85,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [80, 90, 100, 110, 120]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [80, 90, 100, 110, 120]
+     },
+     "E": {
+      "recarga": [13, 12.5, 12, 11.5, 11],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [130, 115, 100],
+      "custo": [100]
+     }
+    },
+    "102": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6]
+     },
+     "W": {
+      "recarga": [13, 12.25, 11.5, 10.75, 10]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8]
+     },
+     "R": {
+      "recarga": [0]
+     }
+    },
+    "103": {
+     "recurso": "mana",
+     "inicial": 418,
+     "por_nivel": 25,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7],
+      "custo": [55, 65, 75, 85, 95]
+     },
+     "W": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [30]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "104": {
+     "recurso": "mana",
+     "inicial": 325,
+     "por_nivel": 40,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [13, 11.25, 9.5, 7.75, 6],
+      "custo": [80]
+     },
+     "W": {
+      "recarga": [26, 24, 22, 20, 18],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [100, 80, 60],
+      "custo": [100]
+     }
+    },
+    "105": {
+     "recurso": "mana",
+     "inicial": 317,
+     "por_nivel": 52,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [30, 40, 50, 60, 70]
+     },
+     "E": {
+      "recarga": [16, 14, 12, 10, 8],
+      "custo": [75, 80, 85, 90, 95]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "106": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 70,
+     "regeneracao": 6.25,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [5],
+      "custo": [20, 25, 30, 35, 40]
+     },
+     "E": {
+      "recarga": [16],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [160, 135, 110],
+      "custo": [100]
+     }
+    },
+    "107": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [0.25]
+     },
+     "W": {
+      "recarga": [0.25]
+     },
+     "E": {
+      "recarga": [0.25]
+     },
+     "R": {
+      "recarga": [100, 90, 80]
+     }
+    },
+    "110": {
+     "recurso": "mana",
+     "inicial": 320,
+     "por_nivel": 40,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [40]
+     },
+     "E": {
+      "recarga": [18, 16, 14, 12, 10],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [100, 80, 60],
+      "custo": [100]
+     }
+    },
+    "111": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 47,
+     "regeneracao": 8.65,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "112": {
+     "recurso": "mana",
+     "inicial": 405,
+     "por_nivel": 45,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "W": {
+      "recarga": [17, 16, 15, 14, 13],
+      "custo": [65]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "113": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 40,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [18, 16.5, 15, 13.5, 12],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [1.5],
+      "custo": [20]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "114": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 60,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [13, 11.25, 9.5, 7.75, 6],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [24, 22, 20, 18, 16],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [110, 90, 70],
+      "custo": [100]
+     }
+    },
+    "115": {
+     "recurso": "mana",
+     "inicial": 480,
+     "por_nivel": 23.5,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [6, 5.5, 5, 4.5, 4],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [80]
+     },
+     "E": {
+      "recarga": [16],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "R": {
+      "recarga": [120, 95, 70],
+      "custo": [100]
+     }
+    },
+    "117": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 55,
+     "regeneracao": 11,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [7],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [18],
+      "custo": [65]
+     },
+     "E": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "119": {
+     "recurso": "mana",
+     "inicial": 361,
+     "por_nivel": 39,
+     "regeneracao": 8.05,
+     "regeneracao_por_nivel": 0.65,
+     "Q": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [45]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [40, 35, 30, 25, 20]
+     },
+     "E": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "120": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 40,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [4],
+      "custo": [28, 26, 24, 22, 20]
+     },
+     "W": {
+      "recarga": [14],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [20, 19, 18, 17, 16],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "121": {
+     "recurso": "mana",
+     "inicial": 327,
+     "por_nivel": 40,
+     "regeneracao": 7.59,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [4],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [9],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "E": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [100]
+     }
+    },
+    "122": {
+     "recurso": "mana",
+     "inicial": 263,
+     "por_nivel": 58,
+     "regeneracao": 6.6,
+     "regeneracao_por_nivel": 0.35,
+     "Q": {
+      "recarga": [9, 7.75, 6.5, 5.25, 4],
+      "custo": [25, 30, 35, 40, 45]
+     },
+     "W": {
+      "recarga": [5],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [26, 23.5, 21, 18.5, 16],
+      "custo": [70, 60, 50, 40, 30]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100, 100, 0]
+     }
+    },
+    "126": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 45,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [16, 14, 12, 10, 8, 6],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [20, 18, 16, 14, 12, 10],
+      "custo": [55]
+     },
+     "R": {
+      "recarga": [6]
+     }
+    },
+    "127": {
+     "recurso": "mana",
+     "inicial": 475,
+     "por_nivel": 30,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "W": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [24, 21, 18, 15, 12],
+      "custo": [80, 85, 90, 95, 100]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "131": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 25,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [15, 13.5, 12, 10.5, 9],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "E": {
+      "recarga": [22, 20, 18, 16, 14],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "133": {
+     "recurso": "mana",
+     "inicial": 269,
+     "por_nivel": 35,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [11, 10.5, 10, 9.5, 9],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [50, 45, 40, 35, 30]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [50]
+     },
+     "R": {
+      "recarga": [3],
+      "custo": [50, 25, 0]
+     }
+    },
+    "134": {
+     "recurso": "mana",
+     "inicial": 480,
+     "por_nivel": 40,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "E": {
+      "recarga": [17, 16.5, 16, 15.5, 15],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "136": {
+     "recurso": "mana",
+     "inicial": 530,
+     "por_nivel": 40,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [3],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "W": {
+      "recarga": [22, 20, 18, 16, 14],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "141": {
+     "recurso": "mana",
+     "inicial": 410,
+     "por_nivel": 50,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.95,
+     "Q": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "E": {
+      "recarga": [21, 19, 17, 15, 13],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "142": {
+     "recurso": "mana",
+     "inicial": 425,
+     "por_nivel": 25,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.65,
+     "Q": {
+      "recarga": [8.5, 8, 7.5, 7, 6.5],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [0.25]
+     },
+     "E": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [80]
+     },
+     "R": {
+      "recarga": [11, 8, 5],
+      "custo": [40]
+     }
+    },
+    "143": {
+     "recurso": "mana",
+     "inicial": 418,
+     "por_nivel": 25,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [55]
+     },
+     "W": {
+      "recarga": [0]
+     },
+     "E": {
+      "recarga": [11],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "R": {
+      "recarga": [110, 100, 90],
+      "custo": [100]
+     }
+    },
+    "145": {
+     "recurso": "mana",
+     "inicial": 345,
+     "por_nivel": 40,
+     "regeneracao": 8.2,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [55]
+     },
+     "W": {
+      "recarga": [20, 18.5, 17, 15.5, 14],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "E": {
+      "recarga": [16, 14.5, 13, 11.5, 10],
+      "custo": [30]
+     },
+     "R": {
+      "recarga": [130, 100, 70],
+      "custo": [100]
+     }
+    },
+    "147": {
+     "recurso": "mana",
+     "inicial": 360,
+     "por_nivel": 40,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.95,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [60, 70, 80, 90, 100]
+     },
+     "W": {
+      "recarga": [22],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [11],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [160, 140, 120],
+      "custo": [100]
+     }
+    },
+    "150": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [16, 14.5, 13, 11.5, 10]
+     },
+     "W": {
+      "recarga": [7]
+     },
+     "E": {
+      "recarga": [22, 19.5, 17, 14.5, 12]
+     },
+     "R": {
+      "recarga": [90, 60, 30]
+     }
+    },
+    "154": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [14, 12.5, 11, 9.5, 8]
+     },
+     "W": {
+      "recarga": [5]
+     },
+     "E": {
+      "recarga": [21, 18, 15, 12, 9]
+     },
+     "R": {
+      "recarga": [120, 105, 90]
+     }
+    },
+    "157": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [4]
+     },
+     "W": {
+      "recarga": [25, 23, 21, 19, 17]
+     },
+     "E": {
+      "recarga": [0.5, 0.4, 0.3, 0.2, 0.1]
+     },
+     "R": {
+      "recarga": [70, 50, 30]
+     }
+    },
+    "161": {
+     "recurso": "mana",
+     "inicial": 469,
+     "por_nivel": 21,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [1.5],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "163": {
+     "recurso": "mana",
+     "inicial": 470,
+     "por_nivel": 30,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7, 6, 5, 4, 3],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "W": {
+      "recarga": [14, 12.5, 11, 9.5, 8],
+      "custo": [40, 30, 20, 10, 0]
+     },
+     "E": {
+      "recarga": [14],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [180, 150, 120],
+      "custo": [100]
+     }
+    },
+    "164": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 52,
+     "regeneracao": 8.15,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [25]
+     },
+     "W": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [140, 115, 90],
+      "custo": [100]
+     }
+    },
+    "166": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 40,
+     "regeneracao": 8.2,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [18, 14, 10, 6, 2],
+      "custo": [40, 30, 20, 10, 0]
+     },
+     "E": {
+      "recarga": [18, 16.5, 15, 13.5, 12],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [100]
+     }
+    },
+    "200": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [4, 3.25, 2.5, 1.75, 1]
+     },
+     "W": {
+      "recarga": [12, 11, 10, 9, 8]
+     },
+     "E": {
+      "recarga": [24, 21, 18, 15, 12]
+     },
+     "R": {
+      "recarga": [1]
+     }
+    },
+    "201": {
+     "recurso": "mana",
+     "inicial": 311,
+     "por_nivel": 45,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "W": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [16, 14, 12, 10, 8],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "R": {
+      "recarga": [130, 115, 100],
+      "custo": [100]
+     }
+    },
+    "202": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 50,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [12],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [2],
+      "custo": [30]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "203": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 35,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [9],
+      "custo": [35]
+     },
+     "W": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [14, 12.5, 11, 9.5, 8]
+     },
+     "R": {
+      "recarga": [160, 140, 120],
+      "custo": [100]
+     }
+    },
+    "221": {
+     "recurso": "mana",
+     "inicial": 250,
+     "por_nivel": 45,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [0]
+     },
+     "W": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "E": {
+      "recarga": [24, 22.5, 21, 19.5, 18],
+      "custo": [90, 85, 80, 75, 70]
+     },
+     "R": {
+      "recarga": [80, 75, 70],
+      "custo": [100]
+     }
+    },
+    "222": {
+     "recurso": "mana",
+     "inicial": 260,
+     "por_nivel": 50,
+     "regeneracao": 6.7,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [0.9],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [8, 7, 6, 5, 4],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "E": {
+      "recarga": [24, 20.5, 17, 13.5, 10],
+      "custo": [90]
+     },
+     "R": {
+      "recarga": [85, 65, 45],
+      "custo": [100]
+     }
+    },
+    "223": {
+     "recurso": "mana",
+     "inicial": 325,
+     "por_nivel": 50,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [7, 6.5, 6, 5.5, 5],
+      "custo": [50, 46, 42, 38, 34]
+     },
+     "W": {
+      "recarga": [21, 20, 19, 18, 17],
+      "custo": [60, 75, 90, 105, 120]
+     },
+     "E": {
+      "recarga": [3]
+     },
+     "R": {
+      "recarga": [0],
+      "custo": [100]
+     }
+    },
+    "233": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [13, 12, 11, 10, 9]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10]
+     },
+     "E": {
+      "recarga": [16]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "234": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [5, 4.5, 4, 3.5, 3]
+     },
+     "W": {
+      "recarga": [8]
+     },
+     "E": {
+      "recarga": [14, 12, 10, 8, 6]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "235": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 45,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [15],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "W": {
+      "recarga": [11],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [26, 24.5, 23, 21.5, 20],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "236": {
+     "recurso": "mana",
+     "inicial": 320,
+     "por_nivel": 43,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5],
+      "custo": [48, 56, 64, 72, 80]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [16, 15.5, 15, 14.5, 14],
+      "custo": [32, 24, 16, 8, 0]
+     },
+     "R": {
+      "recarga": [110, 100, 90],
+      "custo": [100]
+     }
+    },
+    "238": {
+     "recurso": "energia",
+     "inicial": 200,
+     "por_nivel": 0,
+     "regeneracao": 50,
+     "regeneracao_por_nivel": 0,
+     "Q": {
+      "recarga": [6],
+      "custo": [75, 70, 65, 60, 55]
+     },
+     "W": {
+      "recarga": [20, 19, 18, 17, 16],
+      "custo": [40, 35, 30, 25, 20]
+     },
+     "E": {
+      "recarga": [5, 4.5, 4, 3.5, 3],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [120, 110, 100]
+     }
+    },
+    "240": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [11, 10, 9, 8, 7]
+     },
+     "W": {
+      "recarga": [13, 12, 11, 10, 9]
+     },
+     "E": {
+      "recarga": [13, 12, 11, 10, 9]
+     },
+     "R": {
+      "recarga": [140, 125, 110]
+     }
+    },
+    "245": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 70,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [40, 50, 60, 70, 80]
+     },
+     "W": {
+      "recarga": [22, 20, 18, 16, 14],
+      "custo": [30, 35, 40, 45, 50]
+     },
+     "E": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [110, 80, 50],
+      "custo": [100]
+     }
+    },
+    "246": {
+     "recurso": "mana",
+     "inicial": 375,
+     "por_nivel": 60,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [7],
+      "custo": [35]
+     },
+     "W": {
+      "recarga": [7],
+      "custo": [25, 30, 35, 40, 45]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [120],
+      "custo": [100]
+     }
+    },
+    "254": {
+     "recurso": "mana",
+     "inicial": 295,
+     "por_nivel": 65,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.65,
+     "Q": {
+      "recarga": [12, 10.5, 9, 7.5, 6],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "W": {
+      "recarga": [0]
+     },
+     "E": {
+      "recarga": [1],
+      "custo": [26, 32, 38, 44, 50]
+     },
+     "R": {
+      "recarga": [140, 115, 90],
+      "custo": [100]
+     }
+    },
+    "266": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [14, 12, 10, 8, 6]
+     },
+     "W": {
+      "recarga": [18, 16.5, 15, 13.5, 12]
+     },
+     "E": {
+      "recarga": [9, 8, 7, 6, 5]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "267": {
+     "recurso": "mana",
+     "inicial": 365,
+     "por_nivel": 43,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "E": {
+      "recarga": [11],
+      "custo": [55, 60, 65, 70, 75]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "268": {
+     "recurso": "mana",
+     "inicial": 320,
+     "por_nivel": 50,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [14, 12, 10, 8, 6],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "W": {
+      "recarga": [1.5],
+      "custo": [40, 35, 30, 25, 20]
+     },
+     "E": {
+      "recarga": [22, 20.5, 19, 17.5, 16],
+      "custo": [60]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "350": {
+     "recurso": "mana",
+     "inicial": 440,
+     "por_nivel": 45,
+     "regeneracao": 10,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [6.5],
+      "custo": [50, 55, 60, 65, 70, 75]
+     },
+     "W": {
+      "recarga": [0]
+     },
+     "E": {
+      "recarga": [0],
+      "custo": [80, 90, 100, 110, 120]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "360": {
+     "recurso": "mana",
+     "inicial": 349,
+     "por_nivel": 38,
+     "regeneracao": 8.2,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [6, 5, 4, 3, 2],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [30, 28, 26, 24, 22],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [20, 18, 16, 14, 12],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [5]
+     }
+    },
+    "412": {
+     "recurso": "mana",
+     "inicial": 274,
+     "por_nivel": 44,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [19, 16.5, 14, 11.5, 9],
+      "custo": [70]
+     },
+     "W": {
+      "recarga": [21, 20, 19, 18, 17],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [13, 12.25, 11.5, 10.75, 10],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "420": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 50,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "W": {
+      "recarga": [4],
+      "custo": [30]
+     },
+     "E": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [35, 40, 45, 50, 55]
+     },
+     "R": {
+      "recarga": [120, 95, 70],
+      "custo": [100]
+     }
+    },
+    "421": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [4, 3.5, 3, 2.5, 2]
+     },
+     "W": {
+      "recarga": [4]
+     },
+     "E": {
+      "recarga": [6]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "427": {
+     "recurso": "mana",
+     "inicial": 450,
+     "por_nivel": 60,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [0.5],
+      "custo": [30]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [140, 130, 120],
+      "custo": [100]
+     }
+    },
+    "429": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 45,
+     "regeneracao": 6.3,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [30]
+     },
+     "E": {
+      "recarga": [0],
+      "custo": [30]
+     },
+     "R": {
+      "recarga": [160, 140, 120],
+      "custo": [100]
+     }
+    },
+    "432": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 50,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.45,
+     "Q": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [70]
+     },
+     "E": {
+      "recarga": [22, 20.5, 19, 17.5, 16],
+      "custo": [30]
+     },
+     "R": {
+      "recarga": [110, 95, 80],
+      "custo": [100]
+     }
+    },
+    "497": {
+     "recurso": "mana",
+     "inicial": 315,
+     "por_nivel": 50,
+     "regeneracao": 8.75,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [45]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "E": {
+      "recarga": [0],
+      "custo": [40, 45, 50, 55, 60]
+     },
+     "R": {
+      "recarga": [130, 110, 90],
+      "custo": [100]
+     }
+    },
+    "498": {
+     "recurso": "mana",
+     "inicial": 340,
+     "por_nivel": 40,
+     "regeneracao": 8.25,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [35]
+     },
+     "W": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [60, 55, 50, 45, 40]
+     },
+     "E": {
+      "recarga": [12, 11, 10, 9, 8],
+      "custo": [20]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "516": {
+     "recurso": "mana",
+     "inicial": 341,
+     "por_nivel": 65,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.6,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [45]
+     },
+     "W": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "E": {
+      "recarga": [14, 13.5, 13, 12.5, 12],
+      "custo": [35, 40, 45, 50, 55]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "517": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 70,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [55]
+     },
+     "W": {
+      "recarga": [12, 10.5, 9, 7.5, 6],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "E": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [65]
+     },
+     "R": {
+      "recarga": [80, 55, 30],
+      "custo": [75]
+     }
+    },
+    "518": {
+     "recurso": "mana",
+     "inicial": 450,
+     "por_nivel": 30,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "W": {
+      "recarga": [16, 15, 14, 13, 12]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "R": {
+      "recarga": [120, 105, 90],
+      "custo": [100]
+     }
+    },
+    "523": {
+     "recurso": "mana",
+     "inicial": 348,
+     "por_nivel": 42,
+     "regeneracao": 6.5,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [9],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [0.8]
+     },
+     "E": {
+      "recarga": [0]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "526": {
+     "recurso": "mana",
+     "inicial": 320,
+     "por_nivel": 40,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [11, 10.5, 10, 9.5, 9],
+      "custo": [50]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [40]
+     },
+     "E": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "555": {
+     "recurso": "mana",
+     "inicial": 415,
+     "por_nivel": 50,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [70, 75, 80, 85, 90]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [65]
+     },
+     "E": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [100, 85, 70],
+      "custo": [100]
+     }
+    },
+    "711": {
+     "recurso": "mana",
+     "inicial": 490,
+     "por_nivel": 32,
+     "regeneracao": 6,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [8, 7, 6, 5, 4],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "W": {
+      "recarga": [16, 15, 14, 13, 12],
+      "custo": [75]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "777": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [4]
+     },
+     "W": {
+      "recarga": [14]
+     },
+     "E": {
+      "recarga": [22, 19, 16, 13, 10]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "799": {
+     "recurso": "energia",
+     "inicial": 200,
+     "por_nivel": 0,
+     "regeneracao": 50,
+     "regeneracao_por_nivel": 0,
+     "Q": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [70]
+     },
+     "W": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [70]
+     },
+     "E": {
+      "recarga": [13, 12, 11, 10, 9],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [130, 115, 100]
+     }
+    },
+    "800": {
+     "recurso": "mana",
+     "inicial": 455,
+     "por_nivel": 38,
+     "regeneracao": 9,
+     "regeneracao_por_nivel": 0.9,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "W": {
+      "recarga": [30, 28.5, 27, 25.5, 24],
+      "custo": [100, 75, 50, 25, 0]
+     },
+     "E": {
+      "recarga": [11, 10.5, 10, 9.5, 9],
+      "custo": [40, 50, 60, 70, 80]
+     },
+     "R": {
+      "recarga": [120, 90, 60],
+      "custo": [100]
+     }
+    },
+    "804": {
+     "recurso": "mana",
+     "inicial": 275,
+     "por_nivel": 45,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [0],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [0],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [9],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [100, 90, 80],
+      "custo": [100]
+     }
+    },
+    "805": {
+     "recurso": "mana",
+     "inicial": 280,
+     "por_nivel": 60,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [70]
+     },
+     "W": {
+      "recarga": [18, 17, 16, 15, 14],
+      "custo": [60, 65, 70, 75, 80]
+     },
+     "E": {
+      "recarga": [0],
+      "custo": [30, 40, 50, 60, 70]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "875": {
+     "recurso": "outro",
+     "Q": {
+      "recarga": [9, 8, 7, 6, 5]
+     },
+     "W": {
+      "recarga": [18, 16.5, 15, 13.5, 12]
+     },
+     "E": {
+      "recarga": [16, 14.5, 13, 11.5, 10]
+     },
+     "R": {
+      "recarga": [120, 100, 80]
+     }
+    },
+    "876": {
+     "recurso": "mana",
+     "inicial": 410,
+     "por_nivel": 50,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.95,
+     "Q": {
+      "recarga": [6, 5.5, 5, 4.5, 4],
+      "custo": [65]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [12],
+      "custo": [70]
+     },
+     "R": {
+      "recarga": [150, 130, 110],
+      "custo": [50]
+     }
+    },
+    "887": {
+     "recurso": "mana",
+     "inicial": 330,
+     "por_nivel": 40,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [6.5, 5.75, 5, 4.25, 3.5],
+      "custo": [40]
+     },
+     "W": {
+      "recarga": [22, 21, 20, 19, 18],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [13, 12.5, 12, 11.5, 11],
+      "custo": [35]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "888": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 50,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.5,
+     "Q": {
+      "recarga": [16],
+      "custo": [80]
+     },
+     "W": {
+      "recarga": [28, 27, 26, 25, 24],
+      "custo": [80]
+     },
+     "E": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [70, 80, 90, 100, 110]
+     },
+     "R": {
+      "recarga": [150, 130, 110],
+      "custo": [100]
+     }
+    },
+    "893": {
+     "recurso": "mana",
+     "inicial": 475,
+     "por_nivel": 30,
+     "regeneracao": 8,
+     "regeneracao_por_nivel": 0.8,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [60]
+     },
+     "W": {
+      "recarga": [22, 21, 20, 19, 18],
+      "custo": [80]
+     },
+     "E": {
+      "recarga": [15, 14, 13, 12, 11],
+      "custo": [80]
+     },
+     "R": {
+      "recarga": [140, 120, 100],
+      "custo": [100]
+     }
+    },
+    "895": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 35,
+     "regeneracao": 8.2,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [4],
+      "custo": [30]
+     },
+     "W": {
+      "recarga": [26, 25, 24, 23, 22],
+      "custo": [60, 45, 30, 15, 0]
+     },
+     "E": {
+      "recarga": [0.5],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [110, 95, 80],
+      "custo": [100]
+     }
+    },
+    "897": {
+     "recurso": "mana",
+     "inicial": 320,
+     "por_nivel": 60,
+     "regeneracao": 7,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [3.5],
+      "custo": [20]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [45]
+     },
+     "E": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [45, 50, 55, 60, 65]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "901": {
+     "recurso": "mana",
+     "inicial": 300,
+     "por_nivel": 40,
+     "regeneracao": 8.5,
+     "regeneracao_por_nivel": 0.7,
+     "Q": {
+      "recarga": [5.5, 5, 4.5, 4, 3.5],
+      "custo": [25]
+     },
+     "W": {
+      "recarga": [14, 13, 12, 11, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "E": {
+      "recarga": [24, 22, 20, 18, 16],
+      "custo": [65]
+     },
+     "R": {
+      "recarga": [120, 110, 100],
+      "custo": [100]
+     }
+    },
+    "902": {
+     "recurso": "mana",
+     "inicial": 365,
+     "por_nivel": 43,
+     "regeneracao": 11.5,
+     "regeneracao_por_nivel": 0.4,
+     "Q": {
+      "recarga": [0],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "W": {
+      "recarga": [29, 27, 25, 23, 21],
+      "custo": [90, 100, 110, 120, 130]
+     },
+     "E": {
+      "recarga": [0.5],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "R": {
+      "recarga": [160, 145, 130],
+      "custo": [100]
+     }
+    },
+    "904": {
+     "recurso": "mana",
+     "inicial": 350,
+     "por_nivel": 55,
+     "regeneracao": 8.15,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [8, 7.5, 7, 6.5, 6],
+      "custo": [25]
+     },
+     "W": {
+      "recarga": [14, 13.5, 13, 12.5, 12],
+      "custo": [50]
+     },
+     "E": {
+      "recarga": [10, 9.5, 9, 8.5, 8],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [110, 95, 80],
+      "custo": [100]
+     }
+    },
+    "910": {
+     "recurso": "mana",
+     "inicial": 480,
+     "por_nivel": 30,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 0.75,
+     "Q": {
+      "recarga": [10, 9, 8, 7, 6],
+      "custo": [80, 90, 100, 110, 120]
+     },
+     "W": {
+      "recarga": [18, 17.5, 17, 16.5, 16],
+      "custo": [90, 95, 100, 105, 110]
+     },
+     "E": {
+      "recarga": [12, 11.5, 11, 10.5, 10],
+      "custo": [50, 55, 60, 65, 70]
+     },
+     "R": {
+      "recarga": [120, 100, 80],
+      "custo": [100]
+     }
+    },
+    "950": {
+     "recurso": "mana",
+     "inicial": 400,
+     "por_nivel": 55,
+     "regeneracao": 7.5,
+     "regeneracao_por_nivel": 1,
+     "Q": {
+      "recarga": [9, 8.5, 8, 7.5, 7],
+      "custo": [50, 60, 70, 80, 90]
+     },
+     "W": {
+      "recarga": [26, 24, 22, 20, 18],
+      "custo": [60]
+     },
+     "E": {
+      "recarga": [11, 10, 9, 8, 7],
+      "custo": [40]
+     },
+     "R": {
+      "recarga": [110, 95, 80],
+      "custo": [100]
+     }
+    }
+   },
+   "runas": {
+    "8437": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8439": {
+     "papel": "angular",
+     "recarga": [20]
+    },
+    "8465": {
+     "papel": "angular",
+     "recarga": [75, 40]
+    },
+    "8112": {
+     "papel": "angular",
+     "recarga": [20]
+    },
+    "8128": {
+     "papel": "angular",
+     "recarga": [35]
+    },
+    "9923": {
+     "papel": "angular",
+     "recarga": [10]
+    },
+    "8005": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8008": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8021": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8010": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8214": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8229": {
+     "papel": "angular",
+     "recarga": [20, 8]
+    },
+    "8230": {
+     "papel": "angular",
+     "recarga": [20, 10]
+    },
+    "8992": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8351": {
+     "papel": "angular",
+     "recarga": [25]
+    },
+    "8360": {
+     "papel": "angular",
+     "recarga": []
+    },
+    "8369": {
+     "papel": "angular",
+     "recarga": [25, 15]
+    },
+    "8226": {
+     "papel": "mana",
+     "recarga": [15]
+    },
+    "8009": {
+     "papel": "mana",
+     "recarga": [8]
     }
    }
   }
