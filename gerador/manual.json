@@ -96,15 +96,20 @@
       "51": {"nome": "Caitlyn", "parte": "R"},
       "202": {"nome": "Jhin", "parte": "R"},
       "901": {"nome": "Smolder", "parte": "R"},
-      "800": {"nome": "Mel", "parte": "R"}
+      "800": {"nome": "Mel", "parte": "R"},
+      "50": {"nome": "Swain", "parte": "W"},
+      "145": {"nome": "Kai'Sa", "parte": "W"},
+      "166": {"nome": "Akshan", "parte": "R"},
+      "6": {"nome": "Urgot", "parte": "R"},
+      "711": {"nome": "Vex", "parte": "R", "nivel": 11}
     },
     "executa": {
       "555": {"nome": "Pyke", "parte": "R"},
-      "6": {"nome": "Urgot", "parte": "R"},
+      "6": {"nome": "Urgot", "parte": "R", "vida": 25},
       "86": {"nome": "Garen", "parte": "R"},
       "122": {"nome": "Darius", "parte": "R"},
       "31": {"nome": "Cho'Gath", "parte": "R"},
-      "45": {"nome": "Veigar", "parte": "R"},
+      "45": {"nome": "Veigar", "parte": "R", "vida": 33},
       "84": {"nome": "Akali", "parte": "R"},
       "119": {"nome": "Draven", "parte": "R"},
       "222": {"nome": "Jinx", "parte": "R"},
@@ -114,12 +119,34 @@
       "166": {"nome": "Akshan", "parte": "R"},
       "234": {"nome": "Viego", "parte": "R"},
       "805": {"nome": "Locke", "parte": "R"},
-      "28": {"nome": "Evelynn", "parte": "R"},
+      "28": {"nome": "Evelynn", "parte": "R", "vida": 30},
       "238": {"nome": "Zed", "parte": "P"},
-      "80": {"nome": "Pantheon", "parte": "Q"}
+      "80": {"nome": "Pantheon", "parte": "Q", "vida": 20},
+      "136": {"nome": "Aurelion Sol", "parte": "E"},
+      "893": {"nome": "Aurora", "parte": "Q"},
+      "200": {"nome": "Bel'Veth", "parte": "E"},
+      "233": {"nome": "Briar", "parte": "W"},
+      "245": {"nome": "Ekko", "parte": "W", "vida": 30},
+      "60": {"nome": "Elise", "parte": "Q"},
+      "9": {"nome": "Fiddlesticks", "parte": "W"},
+      "910": {"nome": "Hwei", "parte": "Q"},
+      "10": {"nome": "Kayle", "parte": "E"},
+      "203": {"nome": "Kindred", "parte": "E"},
+      "64": {"nome": "Lee Sin", "parte": "Q"},
+      "800": {"nome": "Mel", "parte": "P"},
+      "25": {"nome": "Morgana", "parte": "W"},
+      "950": {"nome": "Naafiri", "parte": "Q"},
+      "76": {"nome": "Nidalee", "parte": "Q"},
+      "246": {"nome": "Qiyana", "parte": "Q", "vida": 50},
+      "147": {"nome": "Seraphine", "parte": "Q"},
+      "35": {"nome": "Shaco", "parte": "E"},
+      "110": {"nome": "Varus", "parte": "W"}
     },
     "isolado": {
-      "121": {"nome": "Kha'Zix", "parte": "Q"}
+      "121": {"nome": "Kha'Zix", "parte": "Q"},
+      "910": {"nome": "Hwei", "parte": "Q"},
+      "30": {"nome": "Karthus", "parte": "Q"},
+      "77": {"nome": "Udyr", "parte": "Q"}
     },
     "invisivel": {
       "35": {"nome": "Shaco", "parte": "Q"},
@@ -128,7 +155,10 @@
       "84": {"nome": "Akali", "parte": "W"},
       "62": {"nome": "Wukong", "parte": "W"},
       "17": {"nome": "Teemo", "parte": "P"},
-      "246": {"nome": "Qiyana", "parte": "Q"}
+      "246": {"nome": "Qiyana", "parte": "Q"},
+      "893": {"nome": "Aurora", "parte": "W"},
+      "518": {"nome": "Neeko", "parte": "W"},
+      "67": {"nome": "Vayne", "parte": "R"}
     },
     "camuflado": {
       "28": {"nome": "Evelynn", "parte": "P", "nivel": 6},
@@ -160,7 +190,17 @@
       "72": {"nome": "Skarner", "parte": "E"},
       "57": {"nome": "Maokai", "parte": "R"},
       "516": {"nome": "Ornn", "parte": "R"},
-      "267": {"nome": "Nami", "parte": "R"}
+      "267": {"nome": "Nami", "parte": "R"},
+      "799": {"nome": "Ambessa", "parte": "R"},
+      "22": {"nome": "Ashe", "parte": "R"},
+      "136": {"nome": "Aurelion Sol", "parte": "R"},
+      "201": {"nome": "Braum", "parte": "R"},
+      "105": {"nome": "Fizz", "parte": "R"},
+      "3": {"nome": "Galio", "parte": "R"},
+      "14": {"nome": "Sion", "parte": "R"},
+      "110": {"nome": "Varus", "parte": "R"},
+      "777": {"nome": "Yone", "parte": "R"},
+      "223": {"nome": "Tahm Kench", "parte": "W"}
     },
     "gancho": {
       "53": {"nome": "Blitzcrank", "parte": "Q"},
@@ -169,7 +209,116 @@
       "555": {"nome": "Pyke", "parte": "Q"},
       "32": {"nome": "Amumu", "parte": "Q"},
       "25": {"nome": "Morgana", "parte": "Q"},
-      "60": {"nome": "Elise", "parte": "E"}
+      "60": {"nome": "Elise", "parte": "E"},
+      "103": {"nome": "Ahri", "parte": "E"},
+      "101": {"nome": "Xerath", "parte": "E"},
+      "427": {"nome": "Ivern", "parte": "Q"},
+      "888": {"nome": "Renata Glasc", "parte": "Q"},
+      "235": {"nome": "Senna", "parte": "W"},
+      "7": {"nome": "LeBlanc", "parte": "E"},
+      "910": {"nome": "Hwei", "parte": "E"},
+      "517": {"nome": "Sylas", "parte": "E"},
+      "234": {"nome": "Viego", "parte": "W"},
+      "266": {"nome": "Aatrox", "parte": "W"}
+    }
+  },
+  "visao": {
+    "leia": "O guia de cada rota: onde pôr sentinela. x e y nas unidades do jogo; de: de quem é o lugar (azul, vermelho ou rio); papel: o que o app explica (rio, entrada, caranguejo, dragao, barao). Em cada rota e fase (comeco: a fase de rotas; meio: depois das primeiras torres), tipo é amarela ou controle, e para limita a um lado. Conferir quando a Riot mexer no mapa.",
+    "lugares": {
+      "rio_topo": {"x": 2580, "y": 11655, "de": "rio", "papel": "rio"},
+      "entrada_azul_topo": {"x": 2205, "y": 10005, "de": "azul", "papel": "entrada"},
+      "entrada_vermelha_topo": {"x": 4530, "y": 12405, "de": "vermelho", "papel": "entrada"},
+      "rio_meio_cima": {"x": 6330, "y": 8430, "de": "rio", "papel": "rio"},
+      "rio_meio_baixo": {"x": 8430, "y": 6330, "de": "rio", "papel": "rio"},
+      "galinhas_azul": {"x": 6540, "y": 5940, "de": "azul", "papel": "entrada"},
+      "galinhas_vermelha": {"x": 8220, "y": 8820, "de": "vermelho", "papel": "entrada"},
+      "rio_baixo": {"x": 12180, "y": 3105, "de": "rio", "papel": "rio"},
+      "entrada_vermelha_baixo": {"x": 12555, "y": 4755, "de": "vermelho", "papel": "entrada"},
+      "entrada_azul_baixo": {"x": 10755, "y": 2280, "de": "azul", "papel": "entrada"},
+      "caranguejo_cima": {"x": 4380, "y": 9480, "de": "rio", "papel": "caranguejo"},
+      "caranguejo_baixo": {"x": 10380, "y": 5280, "de": "rio", "papel": "caranguejo"},
+      "barao": {"x": 5055, "y": 9705, "de": "rio", "papel": "barao"},
+      "barao_vermelho": {"x": 5805, "y": 9915, "de": "vermelho", "papel": "barao"},
+      "barao_azul": {"x": 4230, "y": 8355, "de": "azul", "papel": "barao"},
+      "dragao": {"x": 9705, "y": 5055, "de": "rio", "papel": "dragao"},
+      "dragao_azul": {"x": 8955, "y": 4845, "de": "azul", "papel": "dragao"},
+      "dragao_vermelho": {"x": 10530, "y": 6405, "de": "vermelho", "papel": "dragao"}
+    },
+    "rotas": {
+      "top": {
+        "comeco": [
+          {"lugar": "rio_topo", "tipo": "controle"},
+          {"lugar": "entrada_azul_topo", "tipo": "amarela"},
+          {"lugar": "entrada_vermelha_topo", "tipo": "amarela"}
+        ],
+        "meio": [
+          {"lugar": "barao", "tipo": "controle"},
+          {"lugar": "entrada_vermelha_topo", "tipo": "amarela", "para": "azul"},
+          {"lugar": "barao_vermelho", "tipo": "amarela", "para": "azul"},
+          {"lugar": "entrada_azul_topo", "tipo": "amarela", "para": "vermelho"},
+          {"lugar": "barao_azul", "tipo": "amarela", "para": "vermelho"}
+        ]
+      },
+      "jungle": {
+        "comeco": [
+          {"lugar": "caranguejo_cima", "tipo": "amarela"},
+          {"lugar": "caranguejo_baixo", "tipo": "amarela"},
+          {"lugar": "galinhas_vermelha", "tipo": "amarela", "para": "azul"},
+          {"lugar": "galinhas_azul", "tipo": "amarela", "para": "vermelho"}
+        ],
+        "meio": [
+          {"lugar": "dragao", "tipo": "controle"},
+          {"lugar": "barao", "tipo": "controle"},
+          {"lugar": "dragao_vermelho", "tipo": "amarela", "para": "azul"},
+          {"lugar": "barao_vermelho", "tipo": "amarela", "para": "azul"},
+          {"lugar": "dragao_azul", "tipo": "amarela", "para": "vermelho"},
+          {"lugar": "barao_azul", "tipo": "amarela", "para": "vermelho"}
+        ]
+      },
+      "middle": {
+        "comeco": [
+          {"lugar": "rio_meio_cima", "tipo": "amarela"},
+          {"lugar": "rio_meio_baixo", "tipo": "controle"},
+          {"lugar": "galinhas_vermelha", "tipo": "amarela", "para": "azul"},
+          {"lugar": "galinhas_azul", "tipo": "amarela", "para": "vermelho"}
+        ],
+        "meio": [
+          {"lugar": "barao", "tipo": "controle"},
+          {"lugar": "dragao", "tipo": "controle"},
+          {"lugar": "galinhas_vermelha", "tipo": "amarela", "para": "azul"},
+          {"lugar": "galinhas_azul", "tipo": "amarela", "para": "vermelho"}
+        ]
+      },
+      "bottom": {
+        "comeco": [
+          {"lugar": "rio_baixo", "tipo": "controle"},
+          {"lugar": "entrada_vermelha_baixo", "tipo": "amarela"},
+          {"lugar": "entrada_azul_baixo", "tipo": "amarela"}
+        ],
+        "meio": [
+          {"lugar": "dragao", "tipo": "controle"},
+          {"lugar": "dragao_vermelho", "tipo": "amarela", "para": "azul"},
+          {"lugar": "entrada_vermelha_baixo", "tipo": "amarela", "para": "azul"},
+          {"lugar": "dragao_azul", "tipo": "amarela", "para": "vermelho"},
+          {"lugar": "entrada_azul_baixo", "tipo": "amarela", "para": "vermelho"}
+        ]
+      },
+      "utility": {
+        "comeco": [
+          {"lugar": "rio_baixo", "tipo": "amarela"},
+          {"lugar": "entrada_vermelha_baixo", "tipo": "amarela"},
+          {"lugar": "entrada_azul_baixo", "tipo": "amarela"},
+          {"lugar": "dragao", "tipo": "controle"}
+        ],
+        "meio": [
+          {"lugar": "dragao", "tipo": "controle"},
+          {"lugar": "barao", "tipo": "controle"},
+          {"lugar": "dragao_vermelho", "tipo": "amarela", "para": "azul"},
+          {"lugar": "galinhas_vermelha", "tipo": "amarela", "para": "azul"},
+          {"lugar": "dragao_azul", "tipo": "amarela", "para": "vermelho"},
+          {"lugar": "galinhas_azul", "tipo": "amarela", "para": "vermelho"}
+        ]
+      }
     }
   }
 }

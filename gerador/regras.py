@@ -161,6 +161,12 @@ def tracos(patch: Patch, manual: dict) -> dict[str, list[dict]]:
     return dict(sorted(por_campeao.items(), key=lambda par: int(par[0])))
 
 
+def visao(manual: dict) -> dict:
+    """Os lugares de sentinela do guia de cada rota, como estão na tabela à mão, sem a explicação
+    para quem a edita. Não dependem do patch, mas mudam quando a Riot mexe no mapa."""
+    return {chave: valor for chave, valor in manual["visao"].items() if chave != "leia"}
+
+
 def montar(patch: Patch, manual: dict) -> dict:
     return {
         "curam_muito": sorted(int(i) for i in manual["curam_muito"] if int(i) in patch.campeoes),
@@ -177,6 +183,7 @@ def montar(patch: Patch, manual: dict) -> dict:
         "corta_cura": corta_cura(patch),
         "contra_controle": contra_controle(patch),
         "tracos": tracos(patch, manual),
+        "visao": visao(manual),
     }
 
 
@@ -201,8 +208,8 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
     avisos = []
     if antes.numero.split(".")[0] != depois.numero.split(".")[0]:
         avisos.append(
-            "Temporada nova: conferir `monstros` e os horários de `objetivos` (a Riot costuma "
-            "mexer neles)."
+            "Temporada nova: conferir `monstros`, os horários de `objetivos` e os lugares de "
+            "sentinela de `visao` (a Riot costuma mexer neles)."
         )
     for id_ in sorted(depois.campeoes.keys() - antes.campeoes.keys()):
         campeao = depois.campeoes[id_]
