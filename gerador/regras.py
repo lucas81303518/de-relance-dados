@@ -14,6 +14,11 @@ from .itens import do_mapa, texto
 _PRECO_DE_ITEM_PRONTO = 2000
 _ESCUDO = re.compile(r"<shield\b", re.IGNORECASE)
 _CURA = re.compile(r"<(?:healing|lifesteal|omnivamp)\b", re.IGNORECASE)
+# Feridas Dolorosas: o jogo chama o efeito de "Ferimento", e o nome da passiva às vezes aparece.
+_CORTA_CURA = re.compile(r"Ferimento|Feridas Dolorosas", re.IGNORECASE)
+_ATRIBUTOS = re.compile(r"<stats>(.*?)</stats>", re.IGNORECASE | re.DOTALL)
+_TENACIDADE = re.compile(r"Tenacidade", re.IGNORECASE)
+_MERCURIO = "Items/ItemGroups/Quicksilver"
 
 # Só para o arquivo ficar legível: grupo novo sai com o código que o jogo usa, e vale igual.
 _NOMES_DOS_GRUPOS = {
@@ -110,6 +115,29 @@ def efeitos(patch: Patch, manual: dict) -> dict[str, dict[str, str]]:
     return tabela
 
 
+def corta_cura(patch: Patch) -> list[int]:
+    """Todo item do mapa que corta cura, com as peças baratas: é o que conta na partida."""
+    return sorted(
+        int(codigo)
+        for codigo, item in do_mapa(patch.itens).items()
+        if _CORTA_CURA.search(item.get("description") or "")
+    )
+
+
+def contra_controle(patch: Patch) -> list[int]:
+    """Os itens do grupo Mercúrio do jogo e os que dão Tenacidade nos atributos.
+
+    Só os atributos: o texto de um item que dá Tenacidade a um aliado não serve para você.
+    """
+    loja = do_mapa(patch.itens)
+    achados = {i for i in _do_grupo(patch).get(_MERCURIO, ()) if str(i) in loja}
+    for codigo, item in loja.items():
+        atributos = _ATRIBUTOS.search(item.get("description") or "")
+        if atributos and _TENACIDADE.search(atributos.group(1)):
+            achados.add(int(codigo))
+    return sorted(achados)
+
+
 def apelidos(patch: Patch) -> dict[str, str]:
     """Campeões cujo nome em inglês, o do OP.GG, não é nenhum dos nomes que o client usa."""
     achados = {}
@@ -119,6 +147,18 @@ def apelidos(patch: Patch) -> dict[str, str]:
         if ingles and ingles not in (interno, normalizar(campeao["name"])):
             achados[ingles] = interno
     return achados
+
+
+def tracos(patch: Patch, manual: dict) -> dict[str, list[dict]]:
+    """{campeão: o que ele tem que pesa numa morte}, na ordem da tabela à mão, que vai do que
+    mais pesa ao que menos pesa. O nome na tabela é só para quem lê."""
+    por_campeao = {}
+    for tipo, campeoes in manual["tracos"].items():
+        for id_, traco in campeoes.items():
+            if int(id_) in patch.campeoes:
+                sem_nome = {chave: valor for chave, valor in traco.items() if chave != "nome"}
+                por_campeao.setdefault(id_, []).append({"tipo": tipo, **sem_nome})
+    return dict(sorted(por_campeao.items(), key=lambda par: int(par[0])))
 
 
 def montar(patch: Patch, manual: dict) -> dict:
@@ -133,6 +173,10 @@ def montar(patch: Patch, manual: dict) -> dict:
         },
         "apelidos": apelidos(patch),
         "monstros": manual["monstros"],
+        "objetivos": manual["objetivos"],
+        "corta_cura": corta_cura(patch),
+        "contra_controle": contra_controle(patch),
+        "tracos": tracos(patch, manual),
     }
 
 
@@ -156,13 +200,16 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
     """O que uma pessoa precisa olhar: só o que encosta em regra escrita à mão."""
     avisos = []
     if antes.numero.split(".")[0] != depois.numero.split(".")[0]:
-        avisos.append("Temporada nova: conferir `monstros` (a Riot costuma mexer neles).")
+        avisos.append(
+            "Temporada nova: conferir `monstros` e os horários de `objetivos` (a Riot costuma "
+            "mexer neles)."
+        )
     for id_ in sorted(depois.campeoes.keys() - antes.campeoes.keys()):
         campeao = depois.campeoes[id_]
         onde = ", ".join(_citam_cura(depois, campeao["alias"])) or "nenhuma habilidade"
         avisos.append(
             f"Campeão novo: {campeao['name']} ({id_}). Cura muito? Falam em cura: {onde}. "
-            "Se sim, incluir em `curam_muito`."
+            "Se sim, incluir em `curam_muito`. Tem algo que pesa numa morte? Ver `tracos`."
         )
     for id_, mudou in mudancas["campeoes"].items():
         if any(fato["texto"].startswith("Cura") for fato in mudou["fatos"]):
@@ -170,7 +217,14 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
             avisos.append(
                 f"A cura de {mudou['nome']} ({id_}) mudou, e hoje ele {esta} em `curam_muito`."
             )
+    avisos += _conferir_tracos(depois, manual, mudancas)
     avisos += _conferir_itens(antes, depois, manual)
+    for nome, deduzir in (("corta_cura", corta_cura), ("contra_controle", contra_controle)):
+        velhos, novos = set(deduzir(antes)), set(deduzir(depois))
+        if velhos != novos:
+            trocas = [f"+{i}" for i in sorted(novos - velhos)]
+            mudou = ", ".join(trocas + [f"-{i}" for i in sorted(velhos - novos)])
+            avisos.append(f"`{nome}` mudou ({mudou}): conferir se o texto dos itens bate.")
     for runas in manual["runas"].values():
         for id_, nome in runas.items():
             velha, nova = antes.runas.get(int(id_)), depois.runas.get(int(id_))
@@ -178,6 +232,26 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
                 avisos.append(f"A runa {nome} ({id_}) saiu do jogo: rever `runas`.")
             elif velha and velha.get("longDesc") != nova.get("longDesc"):
                 avisos.append(f"O texto da runa {nome} ({id_}) mudou: rever `runas`.")
+    return avisos
+
+
+def _cita(texto: str, parte: str) -> bool:
+    """Os fatos dizem "Dano do Q", "Outras mudanças no R", "Recarga da passiva"."""
+    onde = r"(?:da|na) passiva" if parte == "P" else rf"(?:do|no) {parte}"
+    return re.search(rf"\b{onde}\b", texto) is not None
+
+
+def _conferir_tracos(depois: Patch, manual: dict, mudancas: dict) -> list[str]:
+    avisos = []
+    for tipo, campeoes in manual["tracos"].items():
+        for id_, traco in campeoes.items():
+            fatos = (mudancas["campeoes"].get(id_) or {}).get("fatos", ())
+            if any(_cita(fato["texto"], traco["parte"]) for fato in fatos):
+                onde = "A passiva" if traco["parte"] == "P" else f"O {traco['parte']}"
+                avisos.append(
+                    f"{onde} de {traco['nome']} ({id_}) mudou: conferir se ainda "
+                    f"vale `{tipo}` em `tracos`."
+                )
     return avisos
 
 

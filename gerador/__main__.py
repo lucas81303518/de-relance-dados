@@ -144,7 +144,8 @@ def _conferir(conteudo: dict) -> None:
     for texto in textos({chave: conteudo[chave] for chave in ("regras", "mudancas")}):
         if len(texto) > _MAIOR_TEXTO or not texto.isprintable() or set(texto) & set("<>"):
             raise RuntimeError(f"texto que o app não aceita: {texto[:80]!r}")
-    tabelas = ("curam_muito", "grupos", "dao_escudo", "efeitos", "monstros")
+    tabelas = ("curam_muito", "grupos", "dao_escudo", "efeitos", "monstros", "objetivos")
+    tabelas += ("corta_cura", "contra_controle", "tracos")
     if vazias := [nome for nome in tabelas if not conteudo["regras"][nome]]:
         raise RuntimeError(f"tabela vazia: {', '.join(vazias)}")
 

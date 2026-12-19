@@ -64,5 +64,112 @@
     "BARON_NASHOR": "barao",
     "RIFTHERALD": "arauto",
     "HORDE": "larvas"
+  },
+  "objetivos": {
+    "CLASSIC": {
+      "dragao": 300, "dragao_volta": 300, "alma": 4, "anciao_volta": 360,
+      "larvas": 480, "larvas_somem": 885, "larvas_quantas": 3,
+      "arauto": 900, "arauto_some": 1185,
+      "barao": 1200, "barao_volta": 360
+    },
+    "SWIFTPLAY": {
+      "dragao": 300, "dragao_volta": 300, "alma": 2, "dragoes": 2, "anciao": 900,
+      "anciao_volta": 360, "larvas": null, "arauto": null,
+      "barao": 720, "barao_volta": 360
+    }
+  },
+  "tracos": {
+    "ve_vida_baixa": {
+      "19": {"nome": "Warwick", "parte": "W", "vida": 50}
+    },
+    "acerta_de_longe": {
+      "22": {"nome": "Ashe", "parte": "R"},
+      "222": {"nome": "Jinx", "parte": "R"},
+      "81": {"nome": "Ezreal", "parte": "R"},
+      "119": {"nome": "Draven", "parte": "R"},
+      "30": {"nome": "Karthus", "parte": "R"},
+      "235": {"nome": "Senna", "parte": "R"},
+      "41": {"nome": "Gangplank", "parte": "R"},
+      "99": {"nome": "Lux", "parte": "R"},
+      "101": {"nome": "Xerath", "parte": "R"},
+      "115": {"nome": "Ziggs", "parte": "R"},
+      "51": {"nome": "Caitlyn", "parte": "R"},
+      "202": {"nome": "Jhin", "parte": "R"},
+      "901": {"nome": "Smolder", "parte": "R"},
+      "800": {"nome": "Mel", "parte": "R"}
+    },
+    "executa": {
+      "555": {"nome": "Pyke", "parte": "R"},
+      "6": {"nome": "Urgot", "parte": "R"},
+      "86": {"nome": "Garen", "parte": "R"},
+      "122": {"nome": "Darius", "parte": "R"},
+      "31": {"nome": "Cho'Gath", "parte": "R"},
+      "45": {"nome": "Veigar", "parte": "R"},
+      "84": {"nome": "Akali", "parte": "R"},
+      "119": {"nome": "Draven", "parte": "R"},
+      "222": {"nome": "Jinx", "parte": "R"},
+      "96": {"nome": "Kog'Maw", "parte": "R"},
+      "202": {"nome": "Jhin", "parte": "R"},
+      "92": {"nome": "Riven", "parte": "R"},
+      "166": {"nome": "Akshan", "parte": "R"},
+      "234": {"nome": "Viego", "parte": "R"},
+      "805": {"nome": "Locke", "parte": "R"},
+      "28": {"nome": "Evelynn", "parte": "R"},
+      "238": {"nome": "Zed", "parte": "P"},
+      "80": {"nome": "Pantheon", "parte": "Q"}
+    },
+    "isolado": {
+      "121": {"nome": "Kha'Zix", "parte": "Q"}
+    },
+    "invisivel": {
+      "35": {"nome": "Shaco", "parte": "Q"},
+      "121": {"nome": "Kha'Zix", "parte": "R"},
+      "91": {"nome": "Talon", "parte": "R"},
+      "84": {"nome": "Akali", "parte": "W"},
+      "62": {"nome": "Wukong", "parte": "W"},
+      "17": {"nome": "Teemo", "parte": "P"},
+      "246": {"nome": "Qiyana", "parte": "Q"}
+    },
+    "camuflado": {
+      "28": {"nome": "Evelynn", "parte": "P", "nivel": 6},
+      "29": {"nome": "Twitch", "parte": "Q"},
+      "107": {"nome": "Rengar", "parte": "R"},
+      "555": {"nome": "Pyke", "parte": "W"},
+      "166": {"nome": "Akshan", "parte": "W"},
+      "234": {"nome": "Viego", "parte": "E"}
+    },
+    "chega_de_longe": {
+      "98": {"nome": "Shen", "parte": "R"},
+      "4": {"nome": "Twisted Fate", "parte": "R"},
+      "80": {"nome": "Pantheon", "parte": "R"},
+      "3": {"nome": "Galio", "parte": "R"},
+      "56": {"nome": "Nocturne", "parte": "R"},
+      "163": {"nome": "Taliyah", "parte": "R"},
+      "13": {"nome": "Ryze", "parte": "R"},
+      "240": {"nome": "Kled", "parte": "R"},
+      "14": {"nome": "Sion", "parte": "R"},
+      "233": {"nome": "Briar", "parte": "R"},
+      "145": {"nome": "Kai'Sa", "parte": "R"},
+      "711": {"nome": "Vex", "parte": "R"}
+    },
+    "prende_de_longe": {
+      "54": {"nome": "Malphite", "parte": "R"},
+      "113": {"nome": "Sejuani", "parte": "R"},
+      "89": {"nome": "Leona", "parte": "R"},
+      "20": {"nome": "Nunu & Willump", "parte": "W"},
+      "72": {"nome": "Skarner", "parte": "E"},
+      "57": {"nome": "Maokai", "parte": "R"},
+      "516": {"nome": "Ornn", "parte": "R"},
+      "267": {"nome": "Nami", "parte": "R"}
+    },
+    "gancho": {
+      "53": {"nome": "Blitzcrank", "parte": "Q"},
+      "412": {"nome": "Thresh", "parte": "Q"},
+      "111": {"nome": "Nautilus", "parte": "Q"},
+      "555": {"nome": "Pyke", "parte": "Q"},
+      "32": {"nome": "Amumu", "parte": "Q"},
+      "25": {"nome": "Morgana", "parte": "Q"},
+      "60": {"nome": "Elise", "parte": "E"}
+    }
   }
 }
