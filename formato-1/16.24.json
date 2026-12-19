@@ -6,7 +6,7 @@
  "origem": {
   "jogo": "16.24.8451217+branch.releases-16-24.content.release",
   "anterior": "16.23.8418428+branch.releases-16-23.content.release",
-  "receita": "ac3a98416d1b2134"
+  "receita": "abd0fc1098d79995"
  },
  "regras": {
   "curam_muito": [
@@ -314,6 +314,478 @@
    "BARON_NASHOR": "barao",
    "RIFTHERALD": "arauto",
    "HORDE": "larvas"
+  },
+  "objetivos": {
+   "CLASSIC": {
+    "dragao": 300,
+    "dragao_volta": 300,
+    "alma": 4,
+    "anciao_volta": 360,
+    "larvas": 480,
+    "larvas_somem": 885,
+    "larvas_quantas": 3,
+    "arauto": 900,
+    "arauto_some": 1185,
+    "barao": 1200,
+    "barao_volta": 360
+   },
+   "SWIFTPLAY": {
+    "dragao": 300,
+    "dragao_volta": 300,
+    "alma": 2,
+    "dragoes": 2,
+    "anciao": 900,
+    "anciao_volta": 360,
+    "larvas": null,
+    "arauto": null,
+    "barao": 720,
+    "barao_volta": 360
+   }
+  },
+  "corta_cura": [
+   3011,
+   3033,
+   3075,
+   3076,
+   3123,
+   3165,
+   3916,
+   6609
+  ],
+  "contra_controle": [
+   2517,
+   3053,
+   3091,
+   3111,
+   3139,
+   3140,
+   3173
+  ],
+  "tracos": {
+   "3": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "4": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "6": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "13": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "14": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "17": [
+    {
+     "tipo": "invisivel",
+     "parte": "P"
+    }
+   ],
+   "19": [
+    {
+     "tipo": "ve_vida_baixa",
+     "parte": "W",
+     "vida": 50
+    }
+   ],
+   "20": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "W"
+    }
+   ],
+   "22": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "25": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "28": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    },
+    {
+     "tipo": "camuflado",
+     "parte": "P",
+     "nivel": 6
+    }
+   ],
+   "29": [
+    {
+     "tipo": "camuflado",
+     "parte": "Q"
+    }
+   ],
+   "30": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "31": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "32": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "35": [
+    {
+     "tipo": "invisivel",
+     "parte": "Q"
+    }
+   ],
+   "41": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "45": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "51": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "53": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "54": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "56": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "57": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "60": [
+    {
+     "tipo": "gancho",
+     "parte": "E"
+    }
+   ],
+   "62": [
+    {
+     "tipo": "invisivel",
+     "parte": "W"
+    }
+   ],
+   "72": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "E"
+    }
+   ],
+   "80": [
+    {
+     "tipo": "executa",
+     "parte": "Q"
+    },
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "81": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "84": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    },
+    {
+     "tipo": "invisivel",
+     "parte": "W"
+    }
+   ],
+   "86": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "89": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "91": [
+    {
+     "tipo": "invisivel",
+     "parte": "R"
+    }
+   ],
+   "92": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "96": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "98": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "99": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "101": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "107": [
+    {
+     "tipo": "camuflado",
+     "parte": "R"
+    }
+   ],
+   "111": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "113": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "115": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "119": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    },
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "121": [
+    {
+     "tipo": "isolado",
+     "parte": "Q"
+    },
+    {
+     "tipo": "invisivel",
+     "parte": "R"
+    }
+   ],
+   "122": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "145": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "163": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "166": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    },
+    {
+     "tipo": "camuflado",
+     "parte": "W"
+    }
+   ],
+   "202": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    },
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "222": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    },
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "233": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "234": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    },
+    {
+     "tipo": "camuflado",
+     "parte": "E"
+    }
+   ],
+   "235": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "238": [
+    {
+     "tipo": "executa",
+     "parte": "P"
+    }
+   ],
+   "240": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "246": [
+    {
+     "tipo": "invisivel",
+     "parte": "Q"
+    }
+   ],
+   "267": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "412": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "516": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "555": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    },
+    {
+     "tipo": "camuflado",
+     "parte": "W"
+    },
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "711": [
+    {
+     "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "800": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ],
+   "805": [
+    {
+     "tipo": "executa",
+     "parte": "R"
+    }
+   ],
+   "901": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    }
+   ]
   }
  },
  "mudancas": {
