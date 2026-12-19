@@ -6,7 +6,7 @@
  "origem": {
   "jogo": "16.24.8451217+branch.releases-16-24.content.release",
   "anterior": "16.23.8418428+branch.releases-16-23.content.release",
-  "receita": "abd0fc1098d79995"
+  "receita": "2f7a5195701ed93b"
  },
  "regras": {
   "curam_muito": [
@@ -366,6 +366,10 @@
     {
      "tipo": "chega_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
     }
    ],
    "4": [
@@ -376,8 +380,31 @@
    ],
    "6": [
     {
-     "tipo": "executa",
+     "tipo": "acerta_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "executa",
+     "parte": "R",
+     "vida": 25
+    }
+   ],
+   "7": [
+    {
+     "tipo": "gancho",
+     "parte": "E"
+    }
+   ],
+   "9": [
+    {
+     "tipo": "executa",
+     "parte": "W"
+    }
+   ],
+   "10": [
+    {
+     "tipo": "executa",
+     "parte": "E"
     }
    ],
    "13": [
@@ -389,6 +416,10 @@
    "14": [
     {
      "tipo": "chega_de_longe",
+     "parte": "R"
+    },
+    {
+     "tipo": "prende_de_longe",
      "parte": "R"
     }
    ],
@@ -415,9 +446,17 @@
     {
      "tipo": "acerta_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
     }
    ],
    "25": [
+    {
+     "tipo": "executa",
+     "parte": "W"
+    },
     {
      "tipo": "gancho",
      "parte": "Q"
@@ -426,7 +465,8 @@
    "28": [
     {
      "tipo": "executa",
-     "parte": "R"
+     "parte": "R",
+     "vida": 30
     },
     {
      "tipo": "camuflado",
@@ -444,6 +484,10 @@
     {
      "tipo": "acerta_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "isolado",
+     "parte": "Q"
     }
    ],
    "31": [
@@ -460,6 +504,10 @@
    ],
    "35": [
     {
+     "tipo": "executa",
+     "parte": "E"
+    },
+    {
      "tipo": "invisivel",
      "parte": "Q"
     }
@@ -473,7 +521,14 @@
    "45": [
     {
      "tipo": "executa",
-     "parte": "R"
+     "parte": "R",
+     "vida": 33
+    }
+   ],
+   "50": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "W"
     }
    ],
    "51": [
@@ -508,6 +563,10 @@
    ],
    "60": [
     {
+     "tipo": "executa",
+     "parte": "Q"
+    },
+    {
      "tipo": "gancho",
      "parte": "E"
     }
@@ -518,16 +577,41 @@
      "parte": "W"
     }
    ],
+   "64": [
+    {
+     "tipo": "executa",
+     "parte": "Q"
+    }
+   ],
+   "67": [
+    {
+     "tipo": "invisivel",
+     "parte": "R"
+    }
+   ],
    "72": [
     {
      "tipo": "prende_de_longe",
      "parte": "E"
     }
    ],
-   "80": [
+   "76": [
     {
      "tipo": "executa",
      "parte": "Q"
+    }
+   ],
+   "77": [
+    {
+     "tipo": "isolado",
+     "parte": "Q"
+    }
+   ],
+   "80": [
+    {
+     "tipo": "executa",
+     "parte": "Q",
+     "vida": 20
     },
     {
      "tipo": "chega_de_longe",
@@ -596,11 +680,37 @@
     {
      "tipo": "acerta_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "gancho",
+     "parte": "E"
+    }
+   ],
+   "103": [
+    {
+     "tipo": "gancho",
+     "parte": "E"
+    }
+   ],
+   "105": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
     }
    ],
    "107": [
     {
      "tipo": "camuflado",
+     "parte": "R"
+    }
+   ],
+   "110": [
+    {
+     "tipo": "executa",
+     "parte": "W"
+    },
+    {
+     "tipo": "prende_de_longe",
      "parte": "R"
     }
    ],
@@ -648,10 +758,30 @@
      "parte": "R"
     }
    ],
+   "136": [
+    {
+     "tipo": "executa",
+     "parte": "E"
+    },
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
    "145": [
+    {
+     "tipo": "acerta_de_longe",
+     "parte": "W"
+    },
     {
      "tipo": "chega_de_longe",
      "parte": "R"
+    }
+   ],
+   "147": [
+    {
+     "tipo": "executa",
+     "parte": "Q"
     }
    ],
    "163": [
@@ -662,12 +792,28 @@
    ],
    "166": [
     {
+     "tipo": "acerta_de_longe",
+     "parte": "R"
+    },
+    {
      "tipo": "executa",
      "parte": "R"
     },
     {
      "tipo": "camuflado",
      "parte": "W"
+    }
+   ],
+   "200": [
+    {
+     "tipo": "executa",
+     "parte": "E"
+    }
+   ],
+   "201": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
     }
    ],
    "202": [
@@ -680,6 +826,12 @@
      "parte": "R"
     }
    ],
+   "203": [
+    {
+     "tipo": "executa",
+     "parte": "E"
+    }
+   ],
    "222": [
     {
      "tipo": "acerta_de_longe",
@@ -690,7 +842,17 @@
      "parte": "R"
     }
    ],
+   "223": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "W"
+    }
+   ],
    "233": [
+    {
+     "tipo": "executa",
+     "parte": "W"
+    },
     {
      "tipo": "chega_de_longe",
      "parte": "R"
@@ -704,12 +866,20 @@
     {
      "tipo": "camuflado",
      "parte": "E"
+    },
+    {
+     "tipo": "gancho",
+     "parte": "W"
     }
    ],
    "235": [
     {
      "tipo": "acerta_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "gancho",
+     "parte": "W"
     }
    ],
    "238": [
@@ -724,10 +894,28 @@
      "parte": "R"
     }
    ],
+   "245": [
+    {
+     "tipo": "executa",
+     "parte": "W",
+     "vida": 30
+    }
+   ],
    "246": [
+    {
+     "tipo": "executa",
+     "parte": "Q",
+     "vida": 50
+    },
     {
      "tipo": "invisivel",
      "parte": "Q"
+    }
+   ],
+   "266": [
+    {
+     "tipo": "gancho",
+     "parte": "W"
     }
    ],
    "267": [
@@ -742,10 +930,28 @@
      "parte": "Q"
     }
    ],
+   "427": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
    "516": [
     {
      "tipo": "prende_de_longe",
      "parte": "R"
+    }
+   ],
+   "517": [
+    {
+     "tipo": "gancho",
+     "parte": "E"
+    }
+   ],
+   "518": [
+    {
+     "tipo": "invisivel",
+     "parte": "W"
     }
    ],
    "555": [
@@ -764,7 +970,24 @@
    ],
    "711": [
     {
+     "tipo": "acerta_de_longe",
+     "parte": "R",
+     "nivel": 11
+    },
+    {
      "tipo": "chega_de_longe",
+     "parte": "R"
+    }
+   ],
+   "777": [
+    {
+     "tipo": "prende_de_longe",
+     "parte": "R"
+    }
+   ],
+   "799": [
+    {
+     "tipo": "prende_de_longe",
      "parte": "R"
     }
    ],
@@ -772,6 +995,10 @@
     {
      "tipo": "acerta_de_longe",
      "parte": "R"
+    },
+    {
+     "tipo": "executa",
+     "parte": "P"
     }
    ],
    "805": [
@@ -780,12 +1007,390 @@
      "parte": "R"
     }
    ],
+   "888": [
+    {
+     "tipo": "gancho",
+     "parte": "Q"
+    }
+   ],
+   "893": [
+    {
+     "tipo": "executa",
+     "parte": "Q"
+    },
+    {
+     "tipo": "invisivel",
+     "parte": "W"
+    }
+   ],
    "901": [
     {
      "tipo": "acerta_de_longe",
      "parte": "R"
     }
+   ],
+   "910": [
+    {
+     "tipo": "executa",
+     "parte": "Q"
+    },
+    {
+     "tipo": "isolado",
+     "parte": "Q"
+    },
+    {
+     "tipo": "gancho",
+     "parte": "E"
+    }
+   ],
+   "950": [
+    {
+     "tipo": "executa",
+     "parte": "Q"
+    }
    ]
+  },
+  "visao": {
+   "lugares": {
+    "rio_topo": {
+     "x": 2580,
+     "y": 11655,
+     "de": "rio",
+     "papel": "rio"
+    },
+    "entrada_azul_topo": {
+     "x": 2205,
+     "y": 10005,
+     "de": "azul",
+     "papel": "entrada"
+    },
+    "entrada_vermelha_topo": {
+     "x": 4530,
+     "y": 12405,
+     "de": "vermelho",
+     "papel": "entrada"
+    },
+    "rio_meio_cima": {
+     "x": 6330,
+     "y": 8430,
+     "de": "rio",
+     "papel": "rio"
+    },
+    "rio_meio_baixo": {
+     "x": 8430,
+     "y": 6330,
+     "de": "rio",
+     "papel": "rio"
+    },
+    "galinhas_azul": {
+     "x": 6540,
+     "y": 5940,
+     "de": "azul",
+     "papel": "entrada"
+    },
+    "galinhas_vermelha": {
+     "x": 8220,
+     "y": 8820,
+     "de": "vermelho",
+     "papel": "entrada"
+    },
+    "rio_baixo": {
+     "x": 12180,
+     "y": 3105,
+     "de": "rio",
+     "papel": "rio"
+    },
+    "entrada_vermelha_baixo": {
+     "x": 12555,
+     "y": 4755,
+     "de": "vermelho",
+     "papel": "entrada"
+    },
+    "entrada_azul_baixo": {
+     "x": 10755,
+     "y": 2280,
+     "de": "azul",
+     "papel": "entrada"
+    },
+    "caranguejo_cima": {
+     "x": 4380,
+     "y": 9480,
+     "de": "rio",
+     "papel": "caranguejo"
+    },
+    "caranguejo_baixo": {
+     "x": 10380,
+     "y": 5280,
+     "de": "rio",
+     "papel": "caranguejo"
+    },
+    "barao": {
+     "x": 5055,
+     "y": 9705,
+     "de": "rio",
+     "papel": "barao"
+    },
+    "barao_vermelho": {
+     "x": 5805,
+     "y": 9915,
+     "de": "vermelho",
+     "papel": "barao"
+    },
+    "barao_azul": {
+     "x": 4230,
+     "y": 8355,
+     "de": "azul",
+     "papel": "barao"
+    },
+    "dragao": {
+     "x": 9705,
+     "y": 5055,
+     "de": "rio",
+     "papel": "dragao"
+    },
+    "dragao_azul": {
+     "x": 8955,
+     "y": 4845,
+     "de": "azul",
+     "papel": "dragao"
+    },
+    "dragao_vermelho": {
+     "x": 10530,
+     "y": 6405,
+     "de": "vermelho",
+     "papel": "dragao"
+    }
+   },
+   "rotas": {
+    "top": {
+     "comeco": [
+      {
+       "lugar": "rio_topo",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "entrada_azul_topo",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "entrada_vermelha_topo",
+       "tipo": "amarela"
+      }
+     ],
+     "meio": [
+      {
+       "lugar": "barao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "entrada_vermelha_topo",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "barao_vermelho",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "entrada_azul_topo",
+       "tipo": "amarela",
+       "para": "vermelho"
+      },
+      {
+       "lugar": "barao_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ]
+    },
+    "jungle": {
+     "comeco": [
+      {
+       "lugar": "caranguejo_cima",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "caranguejo_baixo",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "galinhas_vermelha",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "galinhas_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ],
+     "meio": [
+      {
+       "lugar": "dragao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "barao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "dragao_vermelho",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "barao_vermelho",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "dragao_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      },
+      {
+       "lugar": "barao_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ]
+    },
+    "middle": {
+     "comeco": [
+      {
+       "lugar": "rio_meio_cima",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "rio_meio_baixo",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "galinhas_vermelha",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "galinhas_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ],
+     "meio": [
+      {
+       "lugar": "barao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "dragao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "galinhas_vermelha",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "galinhas_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ]
+    },
+    "bottom": {
+     "comeco": [
+      {
+       "lugar": "rio_baixo",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "entrada_vermelha_baixo",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "entrada_azul_baixo",
+       "tipo": "amarela"
+      }
+     ],
+     "meio": [
+      {
+       "lugar": "dragao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "dragao_vermelho",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "entrada_vermelha_baixo",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "dragao_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      },
+      {
+       "lugar": "entrada_azul_baixo",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ]
+    },
+    "utility": {
+     "comeco": [
+      {
+       "lugar": "rio_baixo",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "entrada_vermelha_baixo",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "entrada_azul_baixo",
+       "tipo": "amarela"
+      },
+      {
+       "lugar": "dragao",
+       "tipo": "controle"
+      }
+     ],
+     "meio": [
+      {
+       "lugar": "dragao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "barao",
+       "tipo": "controle"
+      },
+      {
+       "lugar": "dragao_vermelho",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "galinhas_vermelha",
+       "tipo": "amarela",
+       "para": "azul"
+      },
+      {
+       "lugar": "dragao_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      },
+      {
+       "lugar": "galinhas_azul",
+       "tipo": "amarela",
+       "para": "vermelho"
+      }
+     ]
+    }
+   }
   }
  },
  "mudancas": {
