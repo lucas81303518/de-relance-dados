@@ -3,10 +3,36 @@
  "patch": "16.24",
  "anterior": "16.23",
  "desde": "2026-12-08",
+ "proximos": {
+  "17.1": "2027-01-06",
+  "17.2": "2027-01-26",
+  "17.3": "2027-02-09",
+  "17.4": "2027-02-23",
+  "17.5": "2027-03-09",
+  "17.6": "2027-03-23",
+  "17.7": "2027-04-06",
+  "17.8": "2027-04-20",
+  "17.9": "2027-05-04",
+  "17.10": "2027-05-18",
+  "17.11": "2027-06-01",
+  "17.12": "2027-06-15",
+  "17.13": "2027-06-29",
+  "17.14": "2027-07-20",
+  "17.15": "2027-08-03",
+  "17.16": "2027-08-17",
+  "17.17": "2027-08-31",
+  "17.18": "2027-09-14",
+  "17.19": "2027-09-28",
+  "17.20": "2027-10-12",
+  "17.21": "2027-10-26",
+  "17.22": "2027-11-09",
+  "17.23": "2027-11-22",
+  "17.24": "2027-12-07"
+ },
  "origem": {
-  "jogo": "16.24.8469498+branch.releases-16-24.content.release",
+  "jogo": "16.24.8451217+branch.releases-16-24.content.release",
   "anterior": "16.23.8418428+branch.releases-16-23.content.release",
-  "receita": "48ede4bcd8502a4d"
+  "receita": "10c45774aefa17be"
  },
  "regras": {
   "curam_muito": [2, 8, 9, 16, 19, 36, 37, 48, 50, 106, 122, 147, 154, 233, 234, 235, 266, 267, 350, 420, 517, 902],
@@ -5011,6 +5037,2312 @@
     "8009": {
      "papel": "mana",
      "recarga": [8]
+    }
+   }
+  },
+  "particularidades": {
+   "1": {
+    "alcance": 625,
+    "velocidade": 335,
+    "vida": 560,
+    "armadura": 23,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "P": "atordoa"
+    },
+    "escudo": "E"
+   },
+   "2": {
+    "alcance": 125,
+    "velocidade": 350,
+    "vida": 645,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "cura": "P",
+    "escudo": "W",
+    "defesa": {
+     "R": "controle"
+    }
+   },
+   "3": {
+    "alcance": 150,
+    "velocidade": 340,
+    "vida": 600,
+    "armadura": 24,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "W": "provoca",
+     "E": "alto",
+     "R": "alto"
+    },
+    "escudo": "W"
+   },
+   "4": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 604,
+    "armadura": 24,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "W": "atordoa"
+    }
+   },
+   "5": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 620,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "Q": "alto",
+     "R": "empurra"
+    },
+    "cura": "P",
+    "defesa": {
+     "R": "longe"
+    }
+   },
+   "6": {
+    "alcance": 350,
+    "velocidade": 330,
+    "vida": 655,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "atordoa",
+     "R": "suprime"
+    },
+    "escudo": "E"
+   },
+   "7": {
+    "alcance": 525,
+    "velocidade": 340,
+    "vida": 598,
+    "armadura": 22,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "E": "enraiza"
+    },
+    "defesa": {
+     "P": "invisivel"
+    }
+   },
+   "8": {
+    "alcance": 450,
+    "velocidade": 330,
+    "vida": 600,
+    "armadura": 24,
+    "resistencia": 30,
+    "habilidades": true,
+    "cura": "QWR",
+    "defesa": {
+     "W": "intocavel"
+    }
+   },
+   "9": {
+    "alcance": 480,
+    "velocidade": 335,
+    "vida": 650,
+    "armadura": 34,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "Q": "medo",
+     "E": "silencia"
+    },
+    "cura": "W"
+   },
+   "10": {
+    "alcance": 175,
+    "velocidade": 335,
+    "vida": 670,
+    "armadura": 26,
+    "resistencia": 22,
+    "habilidades": true,
+    "alcance_muda": "nivel",
+    "cura": "W",
+    "defesa": {
+     "R": "invulneravel"
+    }
+   },
+   "11": {
+    "alcance": 175,
+    "velocidade": 355,
+    "vida": 640,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "cura": "W",
+    "defesa": {
+     "Q": "intocavel"
+    }
+   },
+   "12": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 685,
+    "armadura": 40,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "Q": "alto",
+     "W": "empurra",
+     "E": "atordoa"
+    },
+    "cura": "P",
+    "defesa": {
+     "R": "controle"
+    }
+   },
+   "13": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 620,
+    "armadura": 22,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "W": "enraiza"
+    }
+   },
+   "14": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 655,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "Q": "alto",
+     "R": "atordoa"
+    },
+    "cura": "P",
+    "escudo": "W"
+   },
+   "15": {
+    "alcance": 500,
+    "velocidade": 335,
+    "vida": 600,
+    "armadura": 30,
+    "resistencia": 33,
+    "habilidades": true,
+    "cura": "E",
+    "defesa": {
+     "E": "habilidade"
+    }
+   },
+   "16": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 605,
+    "armadura": 32,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "silencia enraiza"
+    },
+    "cura": "QWR"
+   },
+   "17": {
+    "alcance": 500,
+    "velocidade": 330,
+    "vida": 615,
+    "armadura": 24,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "cega"
+    },
+    "defesa": {
+     "P": "invisivel"
+    }
+   },
+   "18": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 640,
+    "armadura": 30,
+    "resistencia": 33,
+    "habilidades": true,
+    "alcance_muda": "nivel",
+    "avanca": "W",
+    "prende": {
+     "R": "empurra"
+    }
+   },
+   "19": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 620,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QR",
+    "prende": {
+     "E": "medo",
+     "R": "suprime"
+    },
+    "cura": "PQR"
+   },
+   "20": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 610,
+    "armadura": 29,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "W": "alto",
+     "E": "enraiza"
+    },
+    "cura": "Q",
+    "escudo": "R"
+   },
+   "21": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 625,
+    "armadura": 25,
+    "resistencia": 33,
+    "habilidades": true
+   },
+   "22": {
+    "alcance": 600,
+    "velocidade": 325,
+    "vida": 610,
+    "armadura": 26,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "R": "atordoa"
+    }
+   },
+   "23": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 696,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "cura": "Q",
+    "defesa": {
+     "R": "nao_morre"
+    }
+   },
+   "24": {
+    "alcance": 125,
+    "velocidade": 350,
+    "vida": 650,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "E": "atordoa"
+    },
+    "defesa": {
+     "E": "ataques"
+    }
+   },
+   "25": {
+    "alcance": 450,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 25,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "enraiza",
+     "R": "atordoa"
+    },
+    "cura": "P",
+    "escudo": "E",
+    "defesa": {
+     "E": "controle"
+    }
+   },
+   "26": {
+    "alcance": 550,
+    "velocidade": 335,
+    "vida": 574,
+    "armadura": 24,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "atordoa"
+    },
+    "defesa": {
+     "R": "revive"
+    }
+   },
+   "27": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 650,
+    "armadura": 34,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "W": "aterra",
+     "E": "empurra"
+    }
+   },
+   "28": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 642,
+    "armadura": 37,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "W": "encanta"
+    },
+    "cura": "P",
+    "defesa": {
+     "P": "camuflado",
+     "R": "intocavel"
+    }
+   },
+   "29": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 630,
+    "armadura": 27,
+    "resistencia": 33,
+    "habilidades": true,
+    "defesa": {
+     "Q": "camuflado"
+    }
+   },
+   "30": {
+    "alcance": 450,
+    "velocidade": 335,
+    "vida": 620,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true
+   },
+   "31": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 644,
+    "armadura": 38,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "Q": "alto",
+     "W": "silencia"
+    },
+    "cura": "P"
+   },
+   "32": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 685,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "Q": "atordoa",
+     "R": "atordoa"
+    }
+   },
+   "33": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 645,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "Q": "empurra",
+     "E": "provoca",
+     "R": "alto"
+    }
+   },
+   "34": {
+    "alcance": 600,
+    "velocidade": 325,
+    "vida": 550,
+    "armadura": 19,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "atordoa"
+    },
+    "defesa": {
+     "P": "revive"
+    }
+   },
+   "35": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 630,
+    "armadura": 30,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "W": "medo"
+    },
+    "defesa": {
+     "Q": "invisivel"
+    }
+   },
+   "36": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 640,
+    "armadura": 32,
+    "resistencia": 29,
+    "habilidades": true,
+    "cura": "PQWR",
+    "defesa": {
+     "P": "controle"
+    }
+   },
+   "37": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 550,
+    "armadura": 26,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "R": "atordoa"
+    },
+    "cura": "W",
+    "escudo": "W"
+   },
+   "38": {
+    "alcance": 150,
+    "velocidade": 335,
+    "vida": 646,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "R",
+    "escudo": "Q"
+   },
+   "39": {
+    "alcance": 200,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 36,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "E": "atordoa"
+    },
+    "cura": "Q"
+   },
+   "40": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 570,
+    "armadura": 28,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "alto",
+     "R": "empurra"
+    },
+    "cura": "R",
+    "escudo": "E"
+   },
+   "41": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 630,
+    "armadura": 31,
+    "resistencia": 32,
+    "habilidades": true,
+    "cura": "W",
+    "defesa": {
+     "W": "controle"
+    }
+   },
+   "42": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 610,
+    "armadura": 27,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "W"
+   },
+   "43": {
+    "alcance": 525,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 28,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "W": "enraiza"
+    },
+    "cura": "R",
+    "escudo": "ER"
+   },
+   "44": {
+    "alcance": 150,
+    "velocidade": 340,
+    "vida": 645,
+    "armadura": 40,
+    "resistencia": 28,
+    "habilidades": true,
+    "prende": {
+     "E": "atordoa"
+    },
+    "cura": "Q",
+    "escudo": "W",
+    "defesa": {
+     "R": "invulneravel"
+    }
+   },
+   "45": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 580,
+    "armadura": 18,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "E": "atordoa"
+    }
+   },
+   "48": {
+    "alcance": 175,
+    "velocidade": 350,
+    "vida": 650,
+    "armadura": 37,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "E": "empurra"
+    },
+    "cura": "P"
+   },
+   "50": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 595,
+    "armadura": 23,
+    "resistencia": 34,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza"
+    },
+    "cura": "PR"
+   },
+   "51": {
+    "alcance": 650,
+    "velocidade": 325,
+    "vida": 580,
+    "armadura": 27,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "W": "enraiza"
+    }
+   },
+   "53": {
+    "alcance": 125,
+    "velocidade": 325,
+    "vida": 600,
+    "armadura": 37,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "Q": "puxa",
+     "E": "alto",
+     "R": "silencia"
+    },
+    "escudo": "P"
+   },
+   "54": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 665,
+    "armadura": 40,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "R": "alto"
+    },
+    "escudo": "P"
+   },
+   "55": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 672,
+    "armadura": 32,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E"
+   },
+   "56": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 640,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "E": "medo"
+    },
+    "cura": "P",
+    "defesa": {
+     "W": "habilidade"
+    }
+   },
+   "57": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 665,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "Q": "empurra",
+     "W": "enraiza",
+     "R": "enraiza"
+    },
+    "cura": "P",
+    "defesa": {
+     "W": "intocavel"
+    }
+   },
+   "58": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 660,
+    "armadura": 35,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "W": "atordoa"
+    },
+    "cura": "Q"
+   },
+   "59": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 640,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QR",
+    "prende": {
+     "Q": "alto"
+    },
+    "escudo": "W"
+   },
+   "60": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 620,
+    "armadura": 30,
+    "resistencia": 30,
+    "habilidades": true,
+    "alcance_muda": "forma",
+    "avanca": "Q",
+    "prende": {
+     "E": "atordoa"
+    },
+    "cura": "P",
+    "defesa": {
+     "E": "intocavel"
+    }
+   },
+   "61": {
+    "alcance": 525,
+    "velocidade": 325,
+    "vida": 565,
+    "armadura": 20,
+    "resistencia": 26,
+    "habilidades": true,
+    "prende": {
+     "R": "puxa"
+    },
+    "escudo": "E"
+   },
+   "62": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 610,
+    "armadura": 31,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "WE",
+    "prende": {
+     "R": "alto"
+    },
+    "defesa": {
+     "W": "invisivel"
+    }
+   },
+   "63": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 570,
+    "armadura": 24,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "atordoa"
+    }
+   },
+   "64": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 645,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QW",
+    "prende": {
+     "R": "empurra"
+    },
+    "cura": "W",
+    "escudo": "W"
+   },
+   "67": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 580,
+    "armadura": 23,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "E": "empurra atordoa"
+    },
+    "defesa": {
+     "R": "invisivel"
+    }
+   },
+   "68": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 640,
+    "armadura": 36,
+    "resistencia": 28,
+    "habilidades": true,
+    "escudo": "W"
+   },
+   "69": {
+    "alcance": 550,
+    "velocidade": 335,
+    "vida": 610,
+    "armadura": 18,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "W": "aterra",
+     "R": "atordoa"
+    },
+    "cura": "E"
+   },
+   "72": {
+    "alcance": 150,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "atordoa",
+     "R": "suprime"
+    },
+    "escudo": "W"
+   },
+   "74": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 558,
+    "armadura": 19,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "atordoa"
+    }
+   },
+   "75": {
+    "alcance": 125,
+    "velocidade": 350,
+    "vida": 650,
+    "armadura": 34,
+    "resistencia": 32,
+    "habilidades": true,
+    "cura": "P"
+   },
+   "76": {
+    "alcance": 525,
+    "velocidade": 335,
+    "vida": 610,
+    "armadura": 32,
+    "resistencia": 30,
+    "habilidades": true,
+    "alcance_muda": "forma",
+    "avanca": "W",
+    "cura": "E"
+   },
+   "77": {
+    "alcance": 125,
+    "velocidade": 350,
+    "vida": 664,
+    "armadura": 31,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "atordoa"
+    },
+    "cura": "W",
+    "escudo": "W",
+    "defesa": {
+     "E": "controle"
+    }
+   },
+   "78": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 610,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "W": "aterra",
+     "E": "atordoa",
+     "R": "empurra"
+    },
+    "escudo": "P"
+   },
+   "79": {
+    "alcance": 125,
+    "velocidade": 330,
+    "vida": 640,
+    "armadura": 38,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "alto",
+     "R": "empurra"
+    },
+    "cura": "P"
+   },
+   "80": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 650,
+    "armadura": 40,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "WR",
+    "prende": {
+     "W": "atordoa"
+    },
+    "defesa": {
+     "E": "frente"
+    }
+   },
+   "81": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 600,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E"
+   },
+   "82": {
+    "alcance": 175,
+    "velocidade": 335,
+    "vida": 645,
+    "armadura": 37,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "E": "puxa",
+     "R": "isola"
+    },
+    "cura": "W",
+    "escudo": "W"
+   },
+   "83": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 650,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "cura": "Q"
+   },
+   "84": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 600,
+    "armadura": 23,
+    "resistencia": 37,
+    "habilidades": true,
+    "avanca": "ER",
+    "defesa": {
+     "W": "invisivel"
+    }
+   },
+   "85": {
+    "alcance": 550,
+    "velocidade": 335,
+    "vida": 580,
+    "armadura": 29,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "P": "atordoa"
+    }
+   },
+   "86": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 690,
+    "armadura": 38,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "Q": "silencia"
+    },
+    "cura": "P",
+    "escudo": "W"
+   },
+   "89": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 646,
+    "armadura": 38,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "Q": "atordoa",
+     "E": "enraiza",
+     "R": "atordoa"
+    }
+   },
+   "90": {
+    "alcance": 500,
+    "velocidade": 335,
+    "vida": 580,
+    "armadura": 18,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "silencia",
+     "R": "suprime"
+    },
+    "defesa": {
+     "P": "controle"
+    }
+   },
+   "91": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 658,
+    "armadura": 30,
+    "resistencia": 36,
+    "habilidades": true,
+    "avanca": "QE",
+    "cura": "Q",
+    "defesa": {
+     "R": "invisivel"
+    }
+   },
+   "92": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 630,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QE",
+    "prende": {
+     "Q": "alto",
+     "W": "atordoa"
+    },
+    "escudo": "E"
+   },
+   "96": {
+    "alcance": 500,
+    "velocidade": 330,
+    "vida": 635,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true
+   },
+   "98": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 610,
+    "armadura": 34,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "E": "provoca"
+    },
+    "escudo": "PR",
+    "defesa": {
+     "W": "ataques"
+    }
+   },
+   "99": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 580,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "enraiza"
+    },
+    "escudo": "W"
+   },
+   "101": {
+    "alcance": 525,
+    "velocidade": 340,
+    "vida": 575,
+    "armadura": 22,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "atordoa"
+    }
+   },
+   "102": {
+    "alcance": 150,
+    "velocidade": 350,
+    "vida": 625,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "R": "medo"
+    },
+    "cura": "W",
+    "escudo": "W"
+   },
+   "103": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 590,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "E": "encanta"
+    },
+    "cura": "P"
+   },
+   "104": {
+    "alcance": 425,
+    "velocidade": 340,
+    "vida": 625,
+    "armadura": 33,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E"
+   },
+   "105": {
+    "alcance": 175,
+    "velocidade": 335,
+    "vida": 640,
+    "armadura": 26,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QE",
+    "prende": {
+     "R": "alto"
+    },
+    "defesa": {
+     "E": "intocavel"
+    }
+   },
+   "106": {
+    "alcance": 150,
+    "velocidade": 340,
+    "vida": 650,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "Q": "atordoa"
+    },
+    "cura": "W",
+    "escudo": "E"
+   },
+   "107": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 590,
+    "armadura": 34,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "PR",
+    "prende": {
+     "E": "enraiza"
+    },
+    "cura": "W",
+    "defesa": {
+     "R": "camuflado"
+    }
+   },
+   "110": {
+    "alcance": 575,
+    "velocidade": 330,
+    "vida": 600,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "R": "enraiza"
+    }
+   },
+   "111": {
+    "alcance": 175,
+    "velocidade": 325,
+    "vida": 646,
+    "armadura": 39,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "P": "enraiza",
+     "Q": "puxa",
+     "R": "alto"
+    },
+    "escudo": "W"
+   },
+   "112": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 600,
+    "armadura": 23,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "W": "atordoa"
+    },
+    "escudo": "Q"
+   },
+   "113": {
+    "alcance": 150,
+    "velocidade": 340,
+    "vida": 630,
+    "armadura": 34,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "Q": "alto",
+     "E": "atordoa",
+     "R": "atordoa"
+    }
+   },
+   "114": {
+    "alcance": 150,
+    "velocidade": 345,
+    "vida": 620,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "W": "atordoa"
+    },
+    "cura": "PR",
+    "defesa": {
+     "W": "invulneravel"
+    }
+   },
+   "115": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 606,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "W": "empurra"
+    }
+   },
+   "117": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 565,
+    "armadura": 26,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "W": "transforma",
+     "R": "alto"
+    },
+    "escudo": "E"
+   },
+   "119": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 675,
+    "armadura": 29,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "E": "empurra"
+    }
+   },
+   "120": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 625,
+    "armadura": 32,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "E": "empurra",
+     "R": "medo"
+    },
+    "cura": "W"
+   },
+   "121": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 643,
+    "armadura": 32,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "cura": "W",
+    "defesa": {
+     "R": "invisivel"
+    }
+   },
+   "122": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 652,
+    "armadura": 37,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "E": "puxa"
+    },
+    "cura": "Q"
+   },
+   "126": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 590,
+    "armadura": 22,
+    "resistencia": 30,
+    "habilidades": true,
+    "alcance_muda": "forma",
+    "avanca": "Q",
+    "prende": {
+     "E": "empurra"
+    }
+   },
+   "127": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 620,
+    "armadura": 22,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "W": "enraiza",
+     "R": "atordoa"
+    },
+    "cura": "R",
+    "defesa": {
+     "R": "estase"
+    }
+   },
+   "131": {
+    "alcance": 150,
+    "velocidade": 345,
+    "vida": 640,
+    "armadura": 31,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "R": "puxa"
+    },
+    "escudo": "W"
+   },
+   "133": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 565,
+    "armadura": 28,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "empurra"
+    }
+   },
+   "134": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 583,
+    "armadura": 25,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "empurra atordoa"
+    }
+   },
+   "136": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 600,
+    "armadura": 22,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "E": "puxa",
+     "R": "atordoa"
+    }
+   },
+   "141": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 655,
+    "armadura": 38,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "W": "alto"
+    },
+    "cura": "PER",
+    "defesa": {
+     "R": "intocavel"
+    }
+   },
+   "142": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 630,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "E": "dorme"
+    }
+   },
+   "143": {
+    "alcance": 575,
+    "velocidade": 340,
+    "vida": 574,
+    "armadura": 29,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza",
+     "R": "alto"
+    }
+   },
+   "145": {
+    "alcance": 525,
+    "velocidade": 335,
+    "vida": 640,
+    "armadura": 25,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "R",
+    "escudo": "R",
+    "defesa": {
+     "E": "invisivel"
+    }
+   },
+   "147": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 570,
+    "armadura": 26,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza",
+     "R": "encanta"
+    },
+    "cura": "W",
+    "escudo": "W"
+   },
+   "150": {
+    "alcance": 175,
+    "velocidade": 335,
+    "vida": 540,
+    "armadura": 32,
+    "resistencia": 30,
+    "habilidades": true,
+    "alcance_muda": "forma",
+    "avanca": "E",
+    "prende": {
+     "W": "atordoa",
+     "R": "empurra atordoa"
+    }
+   },
+   "154": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 685,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "Q": "alto",
+     "E": "alto",
+     "R": "empurra"
+    },
+    "cura": "P",
+    "defesa": {
+     "P": "revive"
+    }
+   },
+   "157": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 590,
+    "armadura": 32,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "Q": "alto",
+     "R": "alto"
+    },
+    "escudo": "P",
+    "defesa": {
+     "W": "projeteis"
+    }
+   },
+   "161": {
+    "alcance": 525,
+    "velocidade": 340,
+    "vida": 590,
+    "armadura": 22,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "alto"
+    }
+   },
+   "163": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 550,
+    "armadura": 18,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "W": "empurra",
+     "E": "atordoa"
+    }
+   },
+   "164": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 650,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "E": "atordoa"
+    },
+    "cura": "W",
+    "escudo": "P",
+    "defesa": {
+     "R": "intocavel"
+    }
+   },
+   "166": {
+    "alcance": 500,
+    "velocidade": 330,
+    "vida": 610,
+    "armadura": 26,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E",
+    "escudo": "P",
+    "defesa": {
+     "W": "camuflado"
+    }
+   },
+   "200": {
+    "alcance": 150,
+    "velocidade": 340,
+    "vida": 580,
+    "armadura": 28,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "W": "alto"
+    },
+    "cura": "E"
+   },
+   "201": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 610,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "P": "atordoa",
+     "R": "alto"
+    },
+    "defesa": {
+     "E": "projeteis"
+    }
+   },
+   "202": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 655,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "W": "enraiza"
+    }
+   },
+   "203": {
+    "alcance": 500,
+    "velocidade": 325,
+    "vida": 595,
+    "armadura": 29,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "Q",
+    "cura": "WR",
+    "defesa": {
+     "R": "nao_morre"
+    }
+   },
+   "221": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 600,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E"
+   },
+   "222": {
+    "alcance": 525,
+    "velocidade": 325,
+    "vida": 610,
+    "armadura": 26,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza"
+    }
+   },
+   "223": {
+    "alcance": 175,
+    "velocidade": 335,
+    "vida": 640,
+    "armadura": 39,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "Q": "atordoa",
+     "W": "alto",
+     "R": "engole"
+    },
+    "cura": "QE",
+    "escudo": "ER"
+   },
+   "233": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 625,
+    "armadura": 30,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QWR",
+    "prende": {
+     "Q": "atordoa",
+     "E": "empurra",
+     "R": "medo"
+    },
+    "cura": "PWER"
+   },
+   "234": {
+    "alcance": 200,
+    "velocidade": 345,
+    "vida": 630,
+    "armadura": 34,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "WR",
+    "prende": {
+     "W": "atordoa",
+     "R": "empurra"
+    },
+    "cura": "PQ",
+    "defesa": {
+     "E": "camuflado"
+    }
+   },
+   "235": {
+    "alcance": 600,
+    "velocidade": 330,
+    "vida": 530,
+    "armadura": 25,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "W": "enraiza"
+    },
+    "cura": "Q",
+    "escudo": "R",
+    "defesa": {
+     "E": "camuflado"
+    }
+   },
+   "236": {
+    "alcance": 500,
+    "velocidade": 335,
+    "vida": 641,
+    "armadura": 28,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E"
+   },
+   "238": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 654,
+    "armadura": 32,
+    "resistencia": 29,
+    "habilidades": true,
+    "avanca": "WR",
+    "defesa": {
+     "R": "intocavel"
+    }
+   },
+   "240": {
+    "alcance": 125,
+    "velocidade": 345,
+    "vida": 410,
+    "armadura": 35,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "Q": "puxa",
+     "R": "empurra"
+    },
+    "escudo": "R"
+   },
+   "245": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 655,
+    "armadura": 32,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "W": "atordoa"
+    },
+    "cura": "R",
+    "escudo": "W",
+    "defesa": {
+     "R": "estase"
+    }
+   },
+   "246": {
+    "alcance": 150,
+    "velocidade": 335,
+    "vida": 590,
+    "armadura": 31,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "WE",
+    "prende": {
+     "Q": "enraiza",
+     "R": "atordoa"
+    },
+    "defesa": {
+     "Q": "invisivel"
+    }
+   },
+   "254": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 655,
+    "armadura": 30,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QR",
+    "prende": {
+     "Q": "empurra",
+     "R": "alto"
+    },
+    "escudo": "P"
+   },
+   "266": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 650,
+    "armadura": 38,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "Q": "alto",
+     "W": "puxa"
+    },
+    "cura": "PE"
+   },
+   "267": {
+    "alcance": 550,
+    "velocidade": 335,
+    "vida": 560,
+    "armadura": 29,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "atordoa",
+     "R": "alto"
+    },
+    "cura": "W"
+   },
+   "268": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 575,
+    "armadura": 25,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "R": "empurra"
+    },
+    "escudo": "E"
+   },
+   "350": {
+    "alcance": 425,
+    "velocidade": 330,
+    "vida": 500,
+    "armadura": 25,
+    "resistencia": 25,
+    "habilidades": true,
+    "avanca": "W",
+    "cura": "PR",
+    "escudo": "E",
+    "defesa": {
+     "W": "intocavel"
+    }
+   },
+   "360": {
+    "alcance": 500,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 26,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "PE",
+    "cura": "R",
+    "defesa": {
+     "W": "projeteis"
+    }
+   },
+   "412": {
+    "alcance": 450,
+    "velocidade": 330,
+    "vida": 620,
+    "armadura": 33,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "Q": "puxa",
+     "E": "empurra"
+    },
+    "escudo": "W"
+   },
+   "420": {
+    "alcance": 125,
+    "velocidade": 350,
+    "vida": 656,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "W",
+    "cura": "P"
+   },
+   "421": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 600,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "W": "alto"
+    },
+    "cura": "P",
+    "defesa": {
+     "R": "intocavel"
+    }
+   },
+   "427": {
+    "alcance": 475,
+    "velocidade": 330,
+    "vida": 630,
+    "armadura": 27,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "Q",
+    "prende": {
+     "Q": "enraiza",
+     "R": "alto"
+    },
+    "escudo": "E"
+   },
+   "429": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 560,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "P",
+    "prende": {
+     "R": "empurra"
+    }
+   },
+   "432": {
+    "alcance": 500,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 32,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "atordoa",
+     "R": "estase"
+    },
+    "cura": "W"
+   },
+   "497": {
+    "alcance": 300,
+    "velocidade": 335,
+    "vida": 610,
+    "armadura": 30,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "WE",
+    "prende": {
+     "W": "alto",
+     "R": "encanta"
+    },
+    "cura": "Q",
+    "escudo": "PE"
+   },
+   "498": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 630,
+    "armadura": 25,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza"
+    },
+    "defesa": {
+     "R": "intocavel"
+    }
+   },
+   "516": {
+    "alcance": 175,
+    "velocidade": 335,
+    "vida": 660,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "alto",
+     "R": "alto"
+    }
+   },
+   "517": {
+    "alcance": 175,
+    "velocidade": 340,
+    "vida": 600,
+    "armadura": 29,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "E": "alto"
+    },
+    "cura": "W"
+   },
+   "518": {
+    "alcance": 550,
+    "velocidade": 340,
+    "vida": 610,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza",
+     "R": "alto atordoa"
+    },
+    "defesa": {
+     "W": "invisivel"
+    }
+   },
+   "523": {
+    "alcance": 550,
+    "velocidade": 325,
+    "vida": 600,
+    "armadura": 26,
+    "resistencia": 33,
+    "habilidades": true,
+    "prende": {
+     "Q": "enraiza"
+    },
+    "cura": "Q"
+   },
+   "526": {
+    "alcance": 175,
+    "velocidade": 315,
+    "vida": 620,
+    "armadura": 30,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "W",
+    "prende": {
+     "Q": "atordoa",
+     "W": "alto",
+     "R": "puxa"
+    },
+    "escudo": "W"
+   },
+   "555": {
+    "alcance": 150,
+    "velocidade": 330,
+    "vida": 670,
+    "armadura": 37,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "prende": {
+     "Q": "puxa",
+     "E": "atordoa"
+    },
+    "cura": "P",
+    "defesa": {
+     "W": "camuflado"
+    }
+   },
+   "711": {
+    "alcance": 550,
+    "velocidade": 335,
+    "vida": 590,
+    "armadura": 23,
+    "resistencia": 28,
+    "habilidades": true,
+    "avanca": "R",
+    "prende": {
+     "P": "medo"
+    },
+    "escudo": "W"
+   },
+   "777": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 620,
+    "armadura": 33,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "QR",
+    "prende": {
+     "Q": "alto",
+     "R": "alto"
+    },
+    "escudo": "W"
+   },
+   "799": {
+    "alcance": 125,
+    "velocidade": 335,
+    "vida": 630,
+    "armadura": 35,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "PR",
+    "prende": {
+     "R": "suprime"
+    },
+    "cura": "R",
+    "escudo": "W"
+   },
+   "800": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 590,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "enraiza"
+    },
+    "escudo": "W",
+    "defesa": {
+     "W": "projeteis"
+    }
+   },
+   "804": {
+    "alcance": 575,
+    "velocidade": 325,
+    "vida": 590,
+    "armadura": 25,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E"
+   },
+   "805": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 620,
+    "armadura": 32,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "cura": "W"
+   },
+   "875": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 670,
+    "armadura": 33,
+    "resistencia": 28,
+    "habilidades": true,
+    "prende": {
+     "E": "atordoa",
+     "R": "suprime"
+    },
+    "cura": "P",
+    "escudo": "W"
+   },
+   "876": {
+    "alcance": 325,
+    "velocidade": 330,
+    "vida": 605,
+    "armadura": 24,
+    "resistencia": 32,
+    "habilidades": true,
+    "prende": {
+     "R": "dorme"
+    },
+    "cura": "P"
+   },
+   "887": {
+    "alcance": 150,
+    "velocidade": 340,
+    "vida": 620,
+    "armadura": 39,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "cura": "P",
+    "defesa": {
+     "W": "intocavel"
+    }
+   },
+   "888": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 545,
+    "armadura": 27,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "enraiza",
+     "R": "enfurece"
+    },
+    "escudo": "E",
+    "defesa": {
+     "W": "nao_morre"
+    }
+   },
+   "893": {
+    "alcance": 550,
+    "velocidade": 335,
+    "vida": 607,
+    "armadura": 23,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "WER",
+    "cura": "P",
+    "defesa": {
+     "W": "invisivel"
+    }
+   },
+   "895": {
+    "alcance": 225,
+    "velocidade": 340,
+    "vida": 570,
+    "armadura": 27,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "R": "puxa"
+    },
+    "cura": "QR",
+    "escudo": "QR",
+    "defesa": {
+     "W": "ataques"
+    }
+   },
+   "897": {
+    "alcance": 150,
+    "velocidade": 330,
+    "vida": 625,
+    "armadura": 36,
+    "resistencia": 30,
+    "habilidades": true,
+    "avanca": "WER",
+    "prende": {
+     "Q": "atordoa",
+     "W": "empurra atordoa",
+     "R": "empurra"
+    },
+    "cura": "R",
+    "escudo": "E"
+   },
+   "901": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 575,
+    "armadura": 24,
+    "resistencia": 33,
+    "habilidades": true,
+    "avanca": "E",
+    "cura": "R"
+   },
+   "902": {
+    "alcance": 525,
+    "velocidade": 330,
+    "vida": 560,
+    "armadura": 26,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "Q": "empurra"
+    },
+    "cura": "WR",
+    "escudo": "E",
+    "defesa": {
+     "R": "controle"
+    }
+   },
+   "904": {
+    "alcance": 175,
+    "velocidade": 345,
+    "vida": 640,
+    "armadura": 36,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "E",
+    "prende": {
+     "Q": "alto",
+     "W": "puxa"
+    },
+    "cura": "QR",
+    "defesa": {
+     "P": "revive"
+    }
+   },
+   "910": {
+    "alcance": 550,
+    "velocidade": 330,
+    "vida": 580,
+    "armadura": 21,
+    "resistencia": 30,
+    "habilidades": true,
+    "prende": {
+     "E": "medo enraiza puxa"
+    },
+    "escudo": "W"
+   },
+   "950": {
+    "alcance": 125,
+    "velocidade": 340,
+    "vida": 610,
+    "armadura": 28,
+    "resistencia": 32,
+    "habilidades": true,
+    "avanca": "ER",
+    "cura": "Q",
+    "escudo": "R",
+    "defesa": {
+     "W": "intocavel"
     }
    }
   }

@@ -19,6 +19,7 @@ _CORTA_CURA = re.compile(r"Ferimento|Feridas Dolorosas", re.IGNORECASE)
 _ATRIBUTOS = re.compile(r"<stats>(.*?)</stats>", re.IGNORECASE | re.DOTALL)
 _TENACIDADE = re.compile(r"Tenacidade", re.IGNORECASE)
 _MERCURIO = "Items/ItemGroups/Quicksilver"
+_POUCOS_PROXIMOS = 3  # patches no calendário: daí em diante, a issue pede os do ano seguinte
 
 # Só para o arquivo ficar legível: grupo novo sai com o código que o jogo usa, e vale igual.
 _NOMES_DOS_GRUPOS = {
@@ -208,6 +209,27 @@ def visao(manual: dict) -> dict:
     return {chave: valor for chave, valor in manual["visao"].items() if chave != "leia"}
 
 
+def particularidades(patch: Patch, manual: dict) -> dict[str, dict]:
+    """O que cada campeão tem: os números do nível 1, do arquivo do jogo, e o que as habilidades
+    dele fazem, da tabela à mão. Campeão fora da tabela sai só com os números, e o que não dá
+    para ler fica de fora."""
+    from .campeoes import atributos
+
+    achados = {}
+    for id_, campeao in sorted(patch.campeoes.items()):
+        try:
+            dele = atributos(patch.campeao(campeao["alias"]))
+        except (SemArquivo, KeyError, TypeError, ValueError, AttributeError, IndexError):
+            continue
+        if not all(valor > 0 for valor in dele.values()):  # o app descartaria o arquivo inteiro
+            continue
+        if a_mao := manual["particularidades"].get(str(id_)):
+            dele |= {"habilidades": True}  # sem isto, vazio quer dizer "ninguém conferiu ainda"
+            dele |= {nome: valor for nome, valor in a_mao.items() if nome != "nome"}
+        achados[str(id_)] = dele
+    return achados
+
+
 def montar(patch: Patch, manual: dict) -> dict:
     return {
         "curam_muito": sorted(int(i) for i in manual["curam_muito"] if int(i) in patch.campeoes),
@@ -229,6 +251,7 @@ def montar(patch: Patch, manual: dict) -> dict:
             "campeoes": habilidades(patch),
             "runas": _runas_das_habilidades(patch, manual),
         },
+        "particularidades": particularidades(patch, manual),
     }
 
 
@@ -248,6 +271,28 @@ def _citam_cura(patch: Patch, apelido: str) -> list[str]:
     ]
 
 
+def _em_ordem(patch: str) -> tuple[int, ...]:
+    return tuple(int(n) for n in patch.split("."))
+
+
+def proximos(depois: Patch, manual: dict) -> dict[str, str]:
+    """O dia de cada patch que ainda vem: o app avisa que o replay do LoL só abre até ele."""
+    agora = _em_ordem(depois.numero)
+    dias = manual["calendario"]["patches"]
+    faltam = sorted((p for p in dias if _em_ordem(p) > agora), key=_em_ordem)
+    return {patch: dias[patch] for patch in faltam}
+
+
+def _conferir_calendario(depois: Patch, manual: dict) -> list[str]:
+    faltam = len(proximos(depois, manual))
+    if faltam > _POUCOS_PROXIMOS:
+        return []
+    return [
+        f"O `calendario` tem mais {faltam} patches: pôr os do ano seguinte, da página Patch "
+        "Schedule da Riot. Sem o dia, o app não avisa antes de os replays pararem de abrir."
+    ]
+
+
 def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[str]:
     """O que uma pessoa precisa olhar: só o que encosta em regra escrita à mão."""
     avisos = []
@@ -261,7 +306,8 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
         onde = ", ".join(_citam_cura(depois, campeao["alias"])) or "nenhuma habilidade"
         avisos.append(
             f"Campeão novo: {campeao['name']} ({id_}). Cura muito? Falam em cura: {onde}. "
-            "Se sim, incluir em `curam_muito`. Tem algo que pesa numa morte? Ver `tracos`."
+            "Se sim, incluir em `curam_muito`. Tem algo que pesa numa morte? Ver `tracos`. O que "
+            "as habilidades dele fazem: escrever em `particularidades`."
         )
     for id_, mudou in mudancas["campeoes"].items():
         if any(fato["texto"].startswith("Cura") for fato in mudou["fatos"]):
@@ -270,6 +316,7 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
                 f"A cura de {mudou['nome']} ({id_}) mudou, e hoje ele {esta} em `curam_muito`."
             )
     avisos += _conferir_tracos(depois, manual, mudancas)
+    avisos += _conferir_particularidades(antes, depois, manual)
     avisos += _conferir_itens(antes, depois, manual)
     for nome, deduzir in (("corta_cura", corta_cura), ("contra_controle", contra_controle)):
         velhos, novos = set(deduzir(antes)), set(deduzir(depois))
@@ -285,6 +332,7 @@ def conferir(antes: Patch, depois: Patch, manual: dict, mudancas: dict) -> list[
             elif velha and velha.get("longDesc") != nova.get("longDesc"):
                 avisos.append(f"O texto da runa {nome} ({id_}) mudou: rever `runas`.")
     avisos += _conferir_runas_das_habilidades(antes, depois, manual)
+    avisos += _conferir_calendario(depois, manual)
     return avisos
 
 
@@ -326,6 +374,43 @@ def _conferir_tracos(depois: Patch, manual: dict, mudancas: dict) -> list[str]:
                     f"{onde} de {traco['nome']} ({id_}) mudou: conferir se ainda "
                     f"vale `{tipo}` em `tracos`."
                 )
+    return avisos
+
+
+def _conferir_particularidades(antes: Patch, depois: Patch, manual: dict) -> list[str]:
+    """O texto de uma habilidade mudou, sem contar os números: o que ela faz pode ser outro."""
+    from .campeoes import Campeao
+
+    avisos = []
+    for id_, campeao in sorted(depois.campeoes.items()):
+        if id_ not in antes.campeoes:
+            continue  # campeão novo já tem o aviso dele
+        try:
+            textos = [
+                {
+                    letra: sorted(
+                        _sem_numeros(lido.habilidades[nome].texto(p.textos)) for nome in nomes
+                    )
+                    for letra, nomes in lido.letras.items()
+                }
+                for p in (antes, depois)
+                for lido in (Campeao(p.campeao(campeao["alias"])),)
+            ]
+        except (SemArquivo, KeyError, TypeError, ValueError, AttributeError, IndexError):
+            avisos.append(
+                f"Não deu para ler as habilidades de {campeao['name']} ({id_}): conferir a linha "
+                "dele em `particularidades`."
+            )
+            continue
+        velho, novo = textos
+        mudou = [letra or "P" for letra in novo if novo[letra] != velho.get(letra)]
+        if mudou:
+            avisos.append(
+                f"O texto do {', '.join(mudou)} de {campeao['name']} ({id_}) mudou: conferir a "
+                "linha dele em `particularidades`."
+            )
+        elif str(id_) not in manual["particularidades"]:
+            avisos.append(f"{campeao['name']} ({id_}) não está em `particularidades`.")
     return avisos
 
 

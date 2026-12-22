@@ -115,6 +115,7 @@ def gerar(antes: Patch, depois: Patch, manual: dict) -> tuple[dict, list[str]]:
         "patch": depois.numero,
         "anterior": antes.numero,
         "desde": depois.desde,
+        "proximos": regras.proximos(depois, manual),
         "origem": {"jogo": depois.montagem, "anterior": antes.montagem, "receita": _receita()},
         "regras": regras.montar(depois, manual),
         "mudancas": mudancas,
@@ -153,6 +154,8 @@ def _conferir(conteudo: dict) -> None:
         raise RuntimeError(f"tabela vazia: {', '.join(vazias)}")
     if not all(conteudo["regras"]["habilidades"].values()):
         raise RuntimeError("tabela vazia: habilidades")
+    if not conteudo["regras"]["particularidades"]:
+        raise RuntimeError("tabela vazia: particularidades")
 
 
 def _numa_linha(achado: re.Match) -> str:

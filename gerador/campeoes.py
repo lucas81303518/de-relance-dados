@@ -246,6 +246,22 @@ def numeros(arquivo: dict) -> dict:
     return saida
 
 
+# Para o painel de particularidades da seleção: {campo da ficha: nome no arquivo do patch}.
+_DA_FICHA = {
+    "attackRangeModifiable": "alcance",
+    "baseMoveSpeedModifiable": "velocidade",
+    "baseHPModifiable": "vida",
+    "baseArmorModifiable": "armadura",
+    "baseMR": "resistencia",
+}
+
+
+def atributos(arquivo: dict) -> dict[str, int]:
+    """O alcance do ataque, a velocidade, a vida, a armadura e a resistência mágica no nível 1."""
+    dados = Campeao(arquivo).ficha
+    return {nome: round(_numero(dados.get(campo))) for campo, nome in _DA_FICHA.items()}
+
+
 def _onde(letra: str) -> str:
     return f"do {letra}" if letra else "da passiva"
 
